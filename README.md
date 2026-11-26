@@ -37,6 +37,3 @@ Open the [master SVG](diagrams/svg/00-master.svg), [visual gallery](diagrams/ind
 5. **Adaptation stays within physiotherapist-approved limits.** Game scores and stronger squeezes alone do not establish clinical recovery.
 
 Original sources remain historical evidence. For current intent, the user's explicit corrections take precedence over the older obstacle example. Proposed engineering choices are labeled in the documents and remain open to later instructions.
-# Rehab-Game
-# Rehab-Game
-# Rehab-Game
