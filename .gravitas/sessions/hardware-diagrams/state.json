@@ -1,0 +1,32 @@
+{
+  "task_id": "hardware-diagrams",
+  "phase": "complete",
+  "completed_criteria": [
+    "AC1",
+    "AC2",
+    "AC3",
+    "AC4",
+    "AC5",
+    "AC6"
+  ],
+  "pending_criteria": [],
+  "known_failures": [],
+  "last_successful_action": "Generated and rendered all diagrams; Gravitas artifact validator passes after final diagram changes.",
+  "next_action": "Delivered master SVG, gallery, complete build guide, vector PDF and hash-verified ZIP.",
+  "verification_counts": {
+    "components": 26,
+    "core_nets": 10,
+    "preserved_historical_hashes": 2,
+    "source_images": 6,
+    "svg_files": 14,
+    "detail_sheets": 13,
+    "embedded_image_instances": 40,
+    "checked_text_labels": 502,
+    "local_links": 136,
+    "build_documents": 7,
+    "pdf_pages": 13,
+    "failure_count": 0
+  },
+  "physical_validation": "Not performed; detailed future procedure is in docs/build/bring-up.md",
+  "archive": "deliverables/stb-r1-build-package.zip"
+}

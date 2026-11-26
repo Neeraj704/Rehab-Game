@@ -1,0 +1,5022 @@
+[
+  {
+    "sheet": "01-system-wiring",
+    "text": "01 / Complete prototype wiring",
+    "left": 54,
+    "right": 583.0,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Logical pin connections beside component photos \u2022 core electronics + pneumatic ball + laptop",
+    "left": 54,
+    "right": 889.59,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "5 V system",
+    "left": 102,
+    "right": 187.34,
+    "top": 152,
+    "bottom": 173.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "3.3 V",
+    "left": 348,
+    "right": 386.62,
+    "top": 152,
+    "bottom": 173.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "GND",
+    "left": 594,
+    "right": 631.7,
+    "top": 152,
+    "bottom": 173.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "SDA",
+    "left": 840,
+    "right": 872.25,
+    "top": 152,
+    "bottom": 173.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "SCL",
+    "left": 1086,
+    "right": 1114.98,
+    "top": 152,
+    "bottom": 173.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "LED data",
+    "left": 1332,
+    "right": 1402.84,
+    "top": 152,
+    "bottom": 173.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Air / control",
+    "left": 1578,
+    "right": 1671.86,
+    "top": 152,
+    "bottom": 173.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "M1 + M2 \u00b7 soft pneumatic ball",
+    "left": 92,
+    "right": 383.42,
+    "top": 189,
+    "bottom": 214.0,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "U2 \u00b7 MPRLS breakout / 0x18",
+    "left": 103,
+    "right": 400.67,
+    "top": 412,
+    "bottom": 439.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "3Vo, RST, EOC: unconnected",
+    "left": 105,
+    "right": 328.02,
+    "top": 707,
+    "bottom": 728.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "U1 \u00b7 ESP32-DevKitC V4",
+    "left": 684,
+    "right": 930.73,
+    "top": 335,
+    "bottom": 363.75,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "USB serial / BLE + target logic",
+    "left": 687,
+    "right": 935.05,
+    "top": 749,
+    "bottom": 771.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "U3 \u00b7 AHCT125N",
+    "left": 1200,
+    "right": 1354.02,
+    "top": 444,
+    "bottom": 470.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "3.3 \u2192 5 V",
+    "left": 1276.3,
+    "right": 1343.7,
+    "top": 558,
+    "bottom": 579.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "pin 1 \u2192 GND",
+    "left": 1264.72,
+    "right": 1355.28,
+    "top": 588,
+    "bottom": 608.0,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "L1 \u00b7 RGB light",
+    "left": 1555,
+    "right": 1686.03,
+    "top": 421,
+    "bottom": 446.0,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "7 pixels / PID 2226",
+    "left": 1555,
+    "right": 1684.45,
+    "top": 685,
+    "bottom": 703.75,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "VIN",
+    "left": 431.41,
+    "right": 462.0,
+    "top": 498,
+    "bottom": 520.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "GND",
+    "left": 422.06,
+    "right": 462.0,
+    "top": 548,
+    "bottom": 570.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "SCL",
+    "left": 431.31,
+    "right": 462.0,
+    "top": 598,
+    "bottom": 620.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "SDA",
+    "left": 427.84,
+    "right": 462.0,
+    "top": 648,
+    "bottom": 670.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "3V3 \u00b7 J2.1",
+    "left": 678,
+    "right": 753.92,
+    "top": 498,
+    "bottom": 520.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "GND",
+    "left": 678,
+    "right": 717.94,
+    "top": 548,
+    "bottom": 570.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "22 \u00b7 J3.3",
+    "left": 678,
+    "right": 743.12,
+    "top": 598,
+    "bottom": 620.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "21 \u00b7 J3.6",
+    "left": 678,
+    "right": 743.12,
+    "top": 648,
+    "bottom": 670.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "18 \u00b7 J3.9",
+    "left": 986.88,
+    "right": 1052.0,
+    "top": 498,
+    "bottom": 520.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "2 / 1A",
+    "left": 1198,
+    "right": 1246.17,
+    "top": 498,
+    "bottom": 520.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "3 / 1Y",
+    "left": 1370.14,
+    "right": 1417.0,
+    "top": 633,
+    "bottom": 655.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "IN",
+    "left": 1553,
+    "right": 1572.8,
+    "top": 633,
+    "bottom": 655.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "R1",
+    "left": 1479.85,
+    "right": 1500.15,
+    "top": 603,
+    "bottom": 624.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "330 \u03a9 at light end",
+    "left": 1440,
+    "right": 1572.84,
+    "top": 726,
+    "bottom": 746.0,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "5V \u00b7 J2.19",
+    "left": 976.08,
+    "right": 1052.0,
+    "top": 408,
+    "bottom": 430.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "5V_SYS \u00b7 USB-derived in this wired view",
+    "left": 1160,
+    "right": 1505.95,
+    "top": 274,
+    "bottom": 296.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "14 / VCC",
+    "left": 1309,
+    "right": 1370.92,
+    "top": 387,
+    "bottom": 407.0,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "PWR",
+    "left": 1650,
+    "right": 1686.67,
+    "top": 350,
+    "bottom": 371.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "7 / GND",
+    "left": 1308,
+    "right": 1370.59,
+    "top": 802,
+    "bottom": 823.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "GND",
+    "left": 1650,
+    "right": 1687.7,
+    "top": 803,
+    "bottom": 824.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Laptop USB \u00b7 data + power",
+    "left": 746.41,
+    "right": 993.59,
+    "top": 223,
+    "bottom": 246.75,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Light-circuit detail is on sheet 05",
+    "left": 92,
+    "right": 432.06,
+    "top": 988,
+    "bottom": 1014.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Includes R2 pull-down, C1 bypass, C2 bulk capacitor and",
+    "left": 92,
+    "right": 564.62,
+    "top": 1024,
+    "bottom": 1046.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "all unused buffer pins.",
+    "left": 92,
+    "right": 281.11,
+    "top": 1049.56,
+    "bottom": 1072.06,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "One controller power source",
+    "left": 657,
+    "right": 954.97,
+    "top": 988,
+    "bottom": 1014.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Battery/boost output is disconnected here. Portable",
+    "left": 657,
+    "right": 1094.8,
+    "top": 1024,
+    "bottom": 1046.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "mode uses BLE and is on sheet 06.",
+    "left": 657,
+    "right": 947.98,
+    "top": 1049.56,
+    "bottom": 1072.06,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Pin rails are logical references",
+    "left": 1222,
+    "right": 1535.38,
+    "top": 988,
+    "bottom": 1014.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Match silkscreen and header table. Dots join nets;",
+    "left": 1222,
+    "right": 1642.08,
+    "top": 1024,
+    "bottom": 1046.5,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "undotted crossings do not connect.",
+    "left": 1222,
+    "right": 1520.86,
+    "top": 1049.56,
+    "bottom": 1072.06,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "01-system-wiring",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1252,
+    "bottom": 1273.25,
+    "width": 1800,
+    "height": 1300
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "02 / Ball layers and sensing placement",
+    "left": 54,
+    "right": 700.06,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "The airtight bladder senses deformation; the electronics stay outside the active grip region",
+    "left": 54,
+    "right": 861.8,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "SEALED AIR",
+    "left": 399.37,
+    "right": 540.63,
+    "top": 543,
+    "bottom": 574.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "pressure changes on squeeze",
+    "left": 351.81,
+    "right": 588.19,
+    "top": 585,
+    "bottom": 606.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "SQUEEZE",
+    "left": 93,
+    "right": 184.52,
+    "top": 514,
+    "bottom": 540.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "M6 \u00b7 light + diffuser on the same neck collar",
+    "left": 252.84,
+    "right": 687.16,
+    "top": 213,
+    "bottom": 238.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "1",
+    "left": 284.28,
+    "right": 295.72,
+    "top": 382,
+    "bottom": 407.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "2",
+    "left": 315.28,
+    "right": 326.72,
+    "top": 443,
+    "bottom": 468.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "3",
+    "left": 465.28,
+    "right": 476.72,
+    "top": 676,
+    "bottom": 701.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "4",
+    "left": 724.28,
+    "right": 735.72,
+    "top": 567,
+    "bottom": 592.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "5",
+    "left": 778.28,
+    "right": 789.72,
+    "top": 509,
+    "bottom": 534.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "68 mm OD \u00b7 initial ergonomic concept",
+    "left": 301.53,
+    "right": 638.47,
+    "top": 964,
+    "bottom": 987.75,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "1 \u00b7 Soft outer sleeve M1",
+    "left": 982,
+    "right": 1224.72,
+    "top": 228,
+    "bottom": 254.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Approximately 3 mm silicone wall; close contact with bladder; comfortable seams and",
+    "left": 982,
+    "right": 1704.05,
+    "top": 264,
+    "bottom": 286.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "texture.",
+    "left": 982,
+    "right": 1047.5,
+    "top": 289.56,
+    "bottom": 312.06,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "2 \u00b7 Sealed elastic bladder M2",
+    "left": 982,
+    "right": 1276.47,
+    "top": 372,
+    "bottom": 398.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Approximately 62 mm inflated OD. A separate sealed bladder carries the air seal.",
+    "left": 982,
+    "right": 1661.88,
+    "top": 408,
+    "bottom": 430.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "3 \u00b7 Connected air volume",
+    "left": 982,
+    "right": 1240.22,
+    "top": 516,
+    "bottom": 542.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Pressure changes reach the tube after equilibration. Uniform pressure is not universal",
+    "left": 982,
+    "right": 1707.64,
+    "top": 552,
+    "bottom": 574.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Newton accuracy.",
+    "left": 982,
+    "right": 1130.44,
+    "top": 577.56,
+    "bottom": 600.06,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "4 \u00b7 Neck adaptor + tube M5/M3",
+    "left": 982,
+    "right": 1302.34,
+    "top": 660,
+    "bottom": 686.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Retained airtight interface; strain relief takes tugs, not the sensor port.",
+    "left": 982,
+    "right": 1577.5,
+    "top": 696,
+    "bottom": 718.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "5 \u00b7 Light outside squeeze zone",
+    "left": 982,
+    "right": 1294.64,
+    "top": 804,
+    "bottom": 830.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Jewel, series resistor and capacitor under a diffuser; no exposed solder or hard grip",
+    "left": 982,
+    "right": 1684.38,
+    "top": 840,
+    "bottom": 862.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "edges.",
+    "left": 982,
+    "right": 1037.89,
+    "top": 865.56,
+    "bottom": 888.06,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "6 \u00b7 Protected external pod",
+    "left": 982,
+    "right": 1251.7,
+    "top": 948,
+    "bottom": 974.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Pressure sensor, ESP32, buffer and optional battery. Smaller integrated PCB is a later",
+    "left": 982,
+    "right": 1694.55,
+    "top": 984,
+    "bottom": 1006.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "iteration.",
+    "left": 982,
+    "right": 1058.45,
+    "top": 1009.56,
+    "bottom": 1032.06,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Concept cross-section only. Actual bladder neck, wall thickness and hand fit require physical evaluation.",
+    "left": 91,
+    "right": 1010.3,
+    "top": 1071,
+    "bottom": 1094.75,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "02-ball-cross-section",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1152,
+    "bottom": 1173.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "03 / Airtight pneumatic connections",
+    "left": 54,
+    "right": 662.66,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Purple lines are air tubing, not electrical wires \u2022 the service branch stays sealed while playing",
+    "left": 54,
+    "right": 877.31,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "M2 \u00b7 sealed bladder",
+    "left": 93.43,
+    "right": 276.57,
+    "top": 723,
+    "bottom": 746.75,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "M5",
+    "left": 494.82,
+    "right": 531.18,
+    "top": 524,
+    "bottom": 554.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "neck adaptor",
+    "left": 460.42,
+    "right": 565.58,
+    "top": 564,
+    "bottom": 585.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "U2 \u00b7 Adafruit MPRLS pressure port",
+    "left": 1145,
+    "right": 1532.64,
+    "top": 414,
+    "bottom": 442.75,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "2.5 mm diameter",
+    "left": 1430,
+    "right": 1591.47,
+    "top": 490,
+    "bottom": 515.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "stainless port; 3.7 mm",
+    "left": 1430,
+    "right": 1637.61,
+    "top": 518.4,
+    "bottom": 543.4,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "long. Tube enters this",
+    "left": 1430,
+    "right": 1633.23,
+    "top": 546.8,
+    "bottom": 571.8,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "port, not an electrical",
+    "left": 1430,
+    "right": 1630.02,
+    "top": 575.1999999999999,
+    "bottom": 600.1999999999999,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "pin.",
+    "left": 1430,
+    "right": 1465.17,
+    "top": 603.5999999999999,
+    "bottom": 628.5999999999999,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "VALVE",
+    "left": 809.48,
+    "right": 870.52,
+    "top": 274,
+    "bottom": 299.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "closed + capped",
+    "left": 783.43,
+    "right": 896.57,
+    "top": 307,
+    "bottom": 325.75,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "M4 \u00b7 fill / reference branch",
+    "left": 951,
+    "right": 1212.17,
+    "top": 260,
+    "bottom": 285.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Open only during setup. Use a compatible hand syringe or",
+    "left": 950,
+    "right": 1498.48,
+    "top": 300,
+    "bottom": 325.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "reference-pressure instrument; reseal before sensing.",
+    "left": 950,
+    "right": 1454.91,
+    "top": 328.4,
+    "bottom": 353.4,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "M3 \u00b7 short soft tube",
+    "left": 648,
+    "right": 852.83,
+    "top": 601,
+    "bottom": 627.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Start near 3/32 in ID; verify fit.",
+    "left": 648,
+    "right": 901.7,
+    "top": 638,
+    "bottom": 660.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Seal",
+    "left": 87,
+    "right": 129.95,
+    "top": 853,
+    "bottom": 879.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Actual neck and barb fit govern leakage. The cosmetic",
+    "left": 87,
+    "right": 542.12,
+    "top": 889,
+    "bottom": 911.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "sleeve seam is not the pressure seal.",
+    "left": 87,
+    "right": 395.16,
+    "top": 914.56,
+    "bottom": 937.06,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Volume + response",
+    "left": 657,
+    "right": 854.38,
+    "top": 853,
+    "bottom": 879.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Short tubing, a low-volume tee and no kinks. Changing",
+    "left": 657,
+    "right": 1119.81,
+    "top": 889,
+    "bottom": 911.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "tubing changes the response and calibration.",
+    "left": 657,
+    "right": 1038.8,
+    "top": 914.56,
+    "bottom": 937.06,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Measure pressure",
+    "left": 1227,
+    "right": 1414.08,
+    "top": 853,
+    "bottom": 879.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "0\u201325 psi is absolute pressure. Use relaxed-ball delta;",
+    "left": 1227,
+    "right": 1666.92,
+    "top": 889,
+    "bottom": 911.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "calibrate separately for Newton estimates.",
+    "left": 1227,
+    "right": 1583.86,
+    "top": 914.56,
+    "bottom": 937.06,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "03-pneumatic-network",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1102,
+    "bottom": 1123.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "04 / Pressure sensor electrical interface",
+    "left": 54,
+    "right": 721.45,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "Four connections \u2022 breakout VIN at 3.3 V \u2022 I\u00b2C address 0x18 \u2022 exact reference modules",
+    "left": 54,
+    "right": 815.09,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "U1 \u00b7 ESP32-DevKitC V4",
+    "left": 113,
+    "right": 370.42,
+    "top": 270,
+    "bottom": 300.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "U2 \u00b7 Adafruit MPRLS / PID 3965",
+    "left": 1154,
+    "right": 1516.02,
+    "top": 270,
+    "bottom": 300.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "3V3 \u00b7 J2.1",
+    "left": 476.08,
+    "right": 552.0,
+    "top": 603,
+    "bottom": 625.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "VIN",
+    "left": 1148,
+    "right": 1178.59,
+    "top": 603,
+    "bottom": 625.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "3V3",
+    "left": 832.06,
+    "right": 867.94,
+    "top": 578,
+    "bottom": 603.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "GND",
+    "left": 512.06,
+    "right": 552.0,
+    "top": 660,
+    "bottom": 682.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "GND",
+    "left": 1148,
+    "right": 1187.94,
+    "top": 660,
+    "bottom": 682.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "GND",
+    "left": 827.3,
+    "right": 872.7,
+    "top": 635,
+    "bottom": 660.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "GPIO22 \u00b7 J3.3",
+    "left": 442.7,
+    "right": 552.0,
+    "top": 717,
+    "bottom": 739.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "SCL",
+    "left": 1148,
+    "right": 1178.69,
+    "top": 717,
+    "bottom": 739.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "SCL",
+    "left": 832.48,
+    "right": 867.52,
+    "top": 692,
+    "bottom": 717.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "GPIO21 \u00b7 J3.6",
+    "left": 442.7,
+    "right": 552.0,
+    "top": 774,
+    "bottom": 796.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "SDA",
+    "left": 1148,
+    "right": 1182.16,
+    "top": 774,
+    "bottom": 796.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "SDA",
+    "left": 830.45,
+    "right": 869.55,
+    "top": 749,
+    "bottom": 774.0,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "Leave these pads unconnected",
+    "left": 107,
+    "right": 429.62,
+    "top": 913,
+    "bottom": 939.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "3Vo = regulator output. RST has an onboard pull-up.",
+    "left": 107,
+    "right": 546.08,
+    "top": 949,
+    "bottom": 971.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "EOC is optional with readiness polling.",
+    "left": 107,
+    "right": 429.86,
+    "top": 974.56,
+    "bottom": 997.06,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "Logic-level compatibility",
+    "left": 667,
+    "right": 922.44,
+    "top": 913,
+    "bottom": 939.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "The breakout has regulation/shifting. No added 5 V I\u00b2C",
+    "left": 667,
+    "right": 1127.8,
+    "top": 949,
+    "bottom": 971.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "pull-ups. Start with short wires at 100 kHz.",
+    "left": 667,
+    "right": 1022.47,
+    "top": 974.56,
+    "bottom": 997.06,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "Pressure range",
+    "left": 1227,
+    "right": 1384.25,
+    "top": 913,
+    "bottom": 939.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "0\u201325 psi absolute \u2248 0\u2013172.4 kPa. Atmospheric baseline",
+    "left": 1227,
+    "right": 1686.56,
+    "top": 949,
+    "bottom": 971.5,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "consumes part of this range.",
+    "left": 1227,
+    "right": 1469.17,
+    "top": 974.56,
+    "bottom": 997.06,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "04-sensor-interface",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1102,
+    "bottom": 1123.25,
+    "width": 1800,
+    "height": 1150
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "05 / Light circuit and 14-pin buffer",
+    "left": 54,
+    "right": 627.17,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "SN74AHCT125N top view \u2022 use AHCT logic \u2022 data resistor and bulk capacitor near the Jewel",
+    "left": 54,
+    "right": 855.8,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "5V_SYS \u00b7 5 V wired / approximately 5.2 V portable",
+    "left": 103,
+    "right": 607.25,
+    "top": 180,
+    "bottom": 206.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "GND \u00b7 shared power and logic reference",
+    "left": 103,
+    "right": 458.94,
+    "top": 991,
+    "bottom": 1014.75,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "ESP32 \u00b7 GPIO18",
+    "left": 104,
+    "right": 280.33,
+    "top": 344,
+    "bottom": 374.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "J3 pin 9 / 3.3 V data",
+    "left": 104,
+    "right": 282.98,
+    "top": 388,
+    "bottom": 413.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "U3",
+    "left": 873.08,
+    "right": 912.92,
+    "top": 507,
+    "bottom": 544.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "AHCT125N",
+    "left": 837.52,
+    "right": 948.48,
+    "top": 556,
+    "bottom": 583.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "1 \u00b7 /1OE",
+    "left": 736,
+    "right": 794.25,
+    "top": 353,
+    "bottom": 373.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "14 \u00b7 VCC",
+    "left": 989.75,
+    "right": 1050.0,
+    "top": 353,
+    "bottom": 373.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "2 \u00b7 1A",
+    "left": 736,
+    "right": 777.12,
+    "top": 415,
+    "bottom": 435.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "13 \u00b7 /4OE",
+    "left": 982.59,
+    "right": 1050.0,
+    "top": 415,
+    "bottom": 435.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "5V",
+    "left": 1120,
+    "right": 1139.92,
+    "top": 413,
+    "bottom": 434.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "3 \u00b7 1Y",
+    "left": 736,
+    "right": 775.97,
+    "top": 477,
+    "bottom": 497.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "12 \u00b7 4A",
+    "left": 999.72,
+    "right": 1050.0,
+    "top": 477,
+    "bottom": 497.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "GND",
+    "left": 1120,
+    "right": 1157.7,
+    "top": 475,
+    "bottom": 496.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "4 \u00b7 /2OE",
+    "left": 736,
+    "right": 794.25,
+    "top": 539,
+    "bottom": 559.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "11 \u00b7 4Y \u00b7 NC",
+    "left": 966.02,
+    "right": 1050.0,
+    "top": 539,
+    "bottom": 559.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "5V",
+    "left": 637.08,
+    "right": 657.0,
+    "top": 537,
+    "bottom": 558.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "5 \u00b7 2A",
+    "left": 736,
+    "right": 777.12,
+    "top": 601,
+    "bottom": 621.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "10 \u00b7 /3OE",
+    "left": 982.59,
+    "right": 1050.0,
+    "top": 601,
+    "bottom": 621.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "GND",
+    "left": 619.3,
+    "right": 657.0,
+    "top": 599,
+    "bottom": 620.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "5V",
+    "left": 1120,
+    "right": 1139.92,
+    "top": 599,
+    "bottom": 620.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "6 \u00b7 2Y \u00b7 NC",
+    "left": 736,
+    "right": 810.83,
+    "top": 663,
+    "bottom": 683.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "9 \u00b7 3A",
+    "left": 1008.88,
+    "right": 1050.0,
+    "top": 663,
+    "bottom": 683.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "GND",
+    "left": 1120,
+    "right": 1157.7,
+    "top": 661,
+    "bottom": 682.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "7 \u00b7 GND",
+    "left": 736,
+    "right": 793.23,
+    "top": 725,
+    "bottom": 745.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "8 \u00b7 3Y \u00b7 NC",
+    "left": 975.17,
+    "right": 1050.0,
+    "top": 725,
+    "bottom": 745.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "R2 \u00b7 100 k\u03a9",
+    "left": 407.45,
+    "right": 496.0,
+    "top": 663,
+    "bottom": 684.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "R1 \u00b7 330 \u03a9",
+    "left": 1420.27,
+    "right": 1499.73,
+    "top": 582,
+    "bottom": 603.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "L1 \u00b7 RGB Jewel",
+    "left": 1533,
+    "right": 1670.94,
+    "top": 343,
+    "bottom": 368.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "IN / DIN",
+    "left": 1528,
+    "right": 1596.81,
+    "top": 612,
+    "bottom": 634.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "PWR",
+    "left": 1563.17,
+    "right": 1602.0,
+    "top": 315,
+    "bottom": 337.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "GND",
+    "left": 1640,
+    "right": 1677.7,
+    "top": 803,
+    "bottom": 824.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "OUT: unconnected",
+    "left": 1530,
+    "right": 1669.84,
+    "top": 700,
+    "bottom": 720.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "C1 \u00b7 100 nF",
+    "left": 1362,
+    "right": 1443.67,
+    "top": 360,
+    "bottom": 380.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "",
+    "left": 1762,
+    "right": 1762.0,
+    "top": 804,
+    "bottom": 824.0,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "+",
+    "left": 1690,
+    "right": 1703.16,
+    "top": 797,
+    "bottom": 825.75,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "C2",
+    "left": 1670,
+    "right": 1691.67,
+    "top": 892,
+    "bottom": 914.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "Unused channel net flags",
+    "left": 97,
+    "right": 362.3,
+    "top": 1101,
+    "bottom": 1127.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "/2OE=4, /3OE=10, /4OE=13 \u2192 VCC. Inputs 5, 9, 12 \u2192 GND.",
+    "left": 97,
+    "right": 568.0,
+    "top": 1137,
+    "bottom": 1159.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "Outputs 6, 8, 11 remain NC.",
+    "left": 97,
+    "right": 330.09,
+    "top": 1162.56,
+    "bottom": 1185.06,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "Local passives",
+    "left": 660,
+    "right": 808.28,
+    "top": 1101,
+    "bottom": 1127.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "C1 beside buffer supply. R1 beside DIN. C2 = 1000 \u00b5F /",
+    "left": 660,
+    "right": 1116.31,
+    "top": 1137,
+    "bottom": 1159.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "10 V at light supply; + to PWR, \u2212 to GND.",
+    "left": 660,
+    "right": 996.44,
+    "top": 1162.56,
+    "bottom": 1185.06,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "Data path + harness",
+    "left": 1223,
+    "right": 1432.53,
+    "top": 1101,
+    "bottom": 1127.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "GPIO18 \u2192 pin 2 \u2192 pin 3 \u2192 J1.3 \u2192 R1 \u2192 IN. J1.1 = PWR; J1.2 =",
+    "left": 1223,
+    "right": 1697.05,
+    "top": 1137,
+    "bottom": 1159.5,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "GND. Limit brightness and measure current.",
+    "left": 1223,
+    "right": 1596.12,
+    "top": 1162.56,
+    "bottom": 1185.06,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "05-light-buffer-circuit",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1372,
+    "bottom": 1393.25,
+    "width": 1800,
+    "height": 1420
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "06 / USB and battery power modes",
+    "left": 54,
+    "right": 637.22,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "Select one controller power input \u2022 disconnect boost output before ESP32 USB programming",
+    "left": 54,
+    "right": 878.28,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "A \u00b7 WIRED / USB SERIAL",
+    "left": 86,
+    "right": 381.69,
+    "top": 229,
+    "bottom": 261.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "B \u00b7 PORTABLE / BLE",
+    "left": 925,
+    "right": 1165.19,
+    "top": 229,
+    "bottom": 261.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "LAPTOP",
+    "left": 212.08,
+    "right": 311.92,
+    "top": 346,
+    "bottom": 378.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "USB data + power",
+    "left": 186.91,
+    "right": 337.09,
+    "top": 390,
+    "bottom": 412.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "W1",
+    "left": 451.61,
+    "right": 482.39,
+    "top": 335,
+    "bottom": 360.0,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "U1 \u00b7 micro-USB input",
+    "left": 530,
+    "right": 743.95,
+    "top": 634,
+    "bottom": 660.25,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "J2.19 5 V \u2192 buffer + light",
+    "left": 117,
+    "right": 373.97,
+    "top": 782,
+    "bottom": 809.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "J2.1 3.3 V \u2192 pressure breakout VIN",
+    "left": 117,
+    "right": 452.03,
+    "top": 829,
+    "bottom": 854.0,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "Battery output unplugged in mode A",
+    "left": 117,
+    "right": 501.55,
+    "top": 937,
+    "bottom": 963.25,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "Use low brightness and check the real USB current budget. A charge-only cable",
+    "left": 117,
+    "right": 783.72,
+    "top": 973,
+    "bottom": 995.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "cannot transmit readings.",
+    "left": 117,
+    "right": 334.81,
+    "top": 998.56,
+    "bottom": 1021.06,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "B1 \u00b7 protected 3.7 V / 2500 mAh",
+    "left": 931,
+    "right": 1222.28,
+    "top": 536,
+    "bottom": 559.75,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "P1 \u00b7 PowerBoost 1000C",
+    "left": 1350,
+    "right": 1562.11,
+    "top": 536,
+    "bottom": 559.75,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "JST battery",
+    "left": 1239.81,
+    "right": 1320.19,
+    "top": 365,
+    "bottom": 385.0,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "P1 5V \u2192 J_PWR.1 \u2192 U1 J2.19 / 5V_SYS",
+    "left": 1025,
+    "right": 1330.06,
+    "top": 687,
+    "bottom": 709.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "P1 GND \u2192 J_PWR.2 \u2192 GND; U1 USB unplugged",
+    "left": 1025,
+    "right": 1407.44,
+    "top": 728,
+    "bottom": 750.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "Charge input W2",
+    "left": 969,
+    "right": 1134.64,
+    "top": 813,
+    "bottom": 838.0,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "5 V / 2 A \u2192 P1 micro-USB",
+    "left": 969,
+    "right": 1160.64,
+    "top": 851,
+    "bottom": 872.25,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "SW3: EN \u2194 GND",
+    "left": 1405,
+    "right": 1552.67,
+    "top": 814,
+    "bottom": 839.0,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "Closed = OFF; open = ON",
+    "left": 1405,
+    "right": 1602.69,
+    "top": 853,
+    "bottom": 874.25,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "Charging and programming are different",
+    "left": 951,
+    "right": 1378.64,
+    "top": 978,
+    "bottom": 1004.25,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "B1 stays attached. P1 USB/BAT/VS pads are not its 5V output. Use P1 for charging;",
+    "left": 951,
+    "right": 1639.66,
+    "top": 1014,
+    "bottom": 1036.5,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "disconnect P1 output before U1 USB.",
+    "left": 951,
+    "right": 1262.59,
+    "top": 1039.56,
+    "bottom": 1062.06,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "PowerBoost charge rate: 1 A. Reference 2500 mAh cell supports it. Verify substitute battery ratings and polarity.",
+    "left": 65,
+    "right": 1056.05,
+    "top": 1251,
+    "bottom": 1274.75,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "06-power-modes",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1312,
+    "bottom": 1333.25,
+    "width": 1800,
+    "height": 1360
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "07 / Protected pod and ball connection",
+    "left": 54,
+    "right": 705.42,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Development boards and battery are outside the ball \u2022 starting enclosure envelope, not production CAD",
+    "left": 54,
+    "right": 977.03,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Soft handheld ball",
+    "left": 80,
+    "right": 297.23,
+    "top": 247,
+    "bottom": 277.0,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Tube + 3-wire light harness",
+    "left": 76,
+    "right": 329.03,
+    "top": 631,
+    "bottom": 656.0,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "M7 \u00b7 EXTERNAL ELECTRONICS POD",
+    "left": 574,
+    "right": 1011.0,
+    "top": 240,
+    "bottom": 272.5,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "U3",
+    "left": 1535.05,
+    "right": 1562.95,
+    "top": 395,
+    "bottom": 421.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "AHCT125N",
+    "left": 1511.17,
+    "right": 1586.83,
+    "top": 436,
+    "bottom": 454.75,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "U1 / U2 / U3: insulated protoboard",
+    "left": 806,
+    "right": 1111.58,
+    "top": 585,
+    "bottom": 607.5,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "P1 near charge access",
+    "left": 1208,
+    "right": 1384.7,
+    "top": 569,
+    "bottom": 590.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Separate battery",
+    "left": 602,
+    "right": 778.56,
+    "top": 719,
+    "bottom": 745.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "pocket",
+    "left": 602,
+    "right": 673.89,
+    "top": 749,
+    "bottom": 775.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "No screws, solder",
+    "left": 602,
+    "right": 758.72,
+    "top": 796,
+    "bottom": 819.75,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "points or squeeze",
+    "left": 602,
+    "right": 760.42,
+    "top": 822.98,
+    "bottom": 846.73,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "loads against the pack.",
+    "left": 602,
+    "right": 806.27,
+    "top": 849.96,
+    "bottom": 873.71,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Retain it without",
+    "left": 602,
+    "right": 748.86,
+    "top": 876.94,
+    "bottom": 900.69,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "compression.",
+    "left": 602,
+    "right": 721.69,
+    "top": 903.9200000000001,
+    "bottom": 927.6700000000001,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Route and service",
+    "left": 1224,
+    "right": 1410.72,
+    "top": 704,
+    "bottom": 730.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "USB connector access; tube strain relief;",
+    "left": 1224,
+    "right": 1599.2,
+    "top": 750,
+    "bottom": 775.0,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "antenna clearance; keyed light",
+    "left": 1224,
+    "right": 1510.08,
+    "top": 778.4,
+    "bottom": 803.4,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "connector; EN switch.",
+    "left": 1224,
+    "right": 1425.94,
+    "top": 806.8,
+    "bottom": 831.8,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Light at the ball neck",
+    "left": 87,
+    "right": 308.27,
+    "top": 803,
+    "bottom": 829.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Protect Jewel + R1 + C2 under a diffuser.",
+    "left": 87,
+    "right": 420.95,
+    "top": 839,
+    "bottom": 861.5,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Tube and wire have separate retention.",
+    "left": 87,
+    "right": 417.47,
+    "top": 864.56,
+    "bottom": 887.06,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Initial pod size: 130 \u00d7 95 \u00d7 35 mm",
+    "left": 88,
+    "right": 428.33,
+    "top": 1048,
+    "bottom": 1074.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Measure actual parts, wiring bends and standoff clearances before fabrication.",
+    "left": 88,
+    "right": 752.36,
+    "top": 1084,
+    "bottom": 1106.5,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Tabletop mounting is a practical first option.",
+    "left": 88,
+    "right": 460.5,
+    "top": 1109.56,
+    "bottom": 1132.06,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Later integrated product",
+    "left": 911,
+    "right": 1170.78,
+    "top": 1048,
+    "bottom": 1074.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Miniaturize PCB/power and isolate rigid parts outside squeeze loads. Re-test grip,",
+    "left": 911,
+    "right": 1598.06,
+    "top": 1084,
+    "bottom": 1106.5,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "sealing, heat and force calibration.",
+    "left": 911,
+    "right": 1202.27,
+    "top": 1109.56,
+    "bottom": 1132.06,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "07-pod-and-assembly",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1302,
+    "bottom": 1323.25,
+    "width": 1800,
+    "height": 1350
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "08 / Sensing, gameplay and feedback",
+    "left": 54,
+    "right": 679.17,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Collect \u2192 Compute \u2192 Communicate \u2022 one squeeze event \u2022 force window expressed as a visible gap",
+    "left": 54,
+    "right": 919.72,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "COLLECT",
+    "left": 86,
+    "right": 176.5,
+    "top": 193,
+    "bottom": 219.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Ball \u2192 pressure sensor \u2192 valid timestamped samples",
+    "left": 86,
+    "right": 524.31,
+    "top": 229,
+    "bottom": 251.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "COMPUTE",
+    "left": 668,
+    "right": 770.27,
+    "top": 193,
+    "bottom": 219.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "ESP32 + host \u2192 event detection and target comparison",
+    "left": 668,
+    "right": 1125.58,
+    "top": 229,
+    "bottom": 251.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "COMMUNICATE",
+    "left": 1250,
+    "right": 1410.81,
+    "top": 193,
+    "bottom": 219.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Game + light + host sound + session history",
+    "left": 1250,
+    "right": 1617.61,
+    "top": 229,
+    "bottom": 251.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "1 \u00b7 Squeeze + pressure",
+    "left": 91,
+    "right": 363.62,
+    "top": 419,
+    "bottom": 450.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Air pressure,",
+    "left": 355,
+    "right": 473.86,
+    "top": 482,
+    "bottom": 507.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "not direct",
+    "left": 355,
+    "right": 445.28,
+    "top": 510.4,
+    "bottom": 535.4,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Newton force.",
+    "left": 355,
+    "right": 486.73,
+    "top": 538.8,
+    "bottom": 563.8,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Save relaxed",
+    "left": 355,
+    "right": 473.11,
+    "top": 567.1999999999999,
+    "bottom": 592.1999999999999,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "baseline and",
+    "left": 355,
+    "right": 474.41,
+    "top": 595.5999999999999,
+    "bottom": 620.5999999999999,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "sample quality.",
+    "left": 355,
+    "right": 496.61,
+    "top": 623.9999999999999,
+    "bottom": 648.9999999999999,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "2 \u00b7 Evaluate one event",
+    "left": 678,
+    "right": 950.53,
+    "top": 419,
+    "bottom": 450.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Filter \u2192 squeeze/release \u2192 completed",
+    "left": 679,
+    "right": 1075.27,
+    "top": 475,
+    "bottom": 503.75,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "peak or approved hold statistic \u2192",
+    "left": 679,
+    "right": 1031.91,
+    "top": 507.65999999999997,
+    "bottom": 536.41,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "target ID / below / inside / above.",
+    "left": 679,
+    "right": 1037.19,
+    "top": 540.3199999999999,
+    "bottom": 569.0699999999999,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Do not pass on a brief green crossing.",
+    "left": 680,
+    "right": 1016.53,
+    "top": 662,
+    "bottom": 684.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "3 \u00b7 Pass through the gap",
+    "left": 1266,
+    "right": 1553.72,
+    "top": 420,
+    "bottom": 450.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Too high \u2192 top; too low \u2192 bottom.",
+    "left": 1265,
+    "right": 1546.27,
+    "top": 670,
+    "bottom": 692.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Target/feedback returns to ESP32 \u2192 physical light",
+    "left": 546.36,
+    "right": 1033.64,
+    "top": 763,
+    "bottom": 788.0,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Light = live guidance + final result",
+    "left": 88,
+    "right": 439.91,
+    "top": 877,
+    "bottom": 903.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Green in band; yellow near; red further away.",
+    "left": 88,
+    "right": 469.2,
+    "top": 913,
+    "bottom": 935.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Idle/device faults have their own states.",
+    "left": 88,
+    "right": 422.22,
+    "top": 938.56,
+    "bottom": 961.06,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Sound is digital",
+    "left": 668,
+    "right": 828.06,
+    "top": 877,
+    "bottom": 903.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Laptop/app plays controllable success/miss feedback.",
+    "left": 668,
+    "right": 1120.34,
+    "top": 913,
+    "bottom": 935.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "No physical ball speaker is required.",
+    "left": 668,
+    "right": 972.06,
+    "top": 938.56,
+    "bottom": 961.06,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Report understandable performance",
+    "left": 1248,
+    "right": 1632.31,
+    "top": 877,
+    "bottom": 903.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Repetitions, accuracy, score and comparable history.",
+    "left": 1248,
+    "right": 1690.11,
+    "top": 913,
+    "bottom": 935.5,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Hide Newton thresholds; score is not clinical recovery.",
+    "left": 1248,
+    "right": 1701.48,
+    "top": 938.56,
+    "bottom": 961.06,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "08-sensing-game-feedback",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1152,
+    "bottom": 1173.25,
+    "width": 1800,
+    "height": 1200
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "09 / Component atlas and item groups",
+    "left": 54,
+    "right": 701.14,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Photos identify the selected modules \u2022 generic mechanical parts and passives are vector concepts",
+    "left": 54,
+    "right": 922.67,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "U1 \u00b7 Controller",
+    "left": 76,
+    "right": 233.78,
+    "top": 197,
+    "bottom": 224.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "ESP32-DevKitC V4 / WROOM-32E",
+    "left": 76,
+    "right": 349.56,
+    "top": 435,
+    "bottom": 457.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "U2 \u00b7 Pressure",
+    "left": 656,
+    "right": 797.94,
+    "top": 197,
+    "bottom": 224.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Adafruit MPRLS / PID 3965 / 0x18",
+    "left": 656,
+    "right": 935.55,
+    "top": 435,
+    "bottom": 457.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "L1 \u00b7 Physical feedback",
+    "left": 1236,
+    "right": 1474.23,
+    "top": 197,
+    "bottom": 224.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "RGB NeoPixel Jewel / PID 2226 / 7 pixels",
+    "left": 1236,
+    "right": 1570.69,
+    "top": 435,
+    "bottom": 457.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "P1 \u00b7 Portable power",
+    "left": 76,
+    "right": 288.16,
+    "top": 535,
+    "bottom": 562.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "PowerBoost 1000C / PID 2465",
+    "left": 76,
+    "right": 327.11,
+    "top": 773,
+    "bottom": 795.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "B1 \u00b7 Compatible battery",
+    "left": 656,
+    "right": 914.39,
+    "top": 535,
+    "bottom": 562.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Protected 3.7 V 2500 mAh / PID 328",
+    "left": 656,
+    "right": 955.28,
+    "top": 773,
+    "bottom": 795.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "U3 \u00b7 Logic buffer",
+    "left": 1236,
+    "right": 1414.59,
+    "top": 535,
+    "bottom": 562.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "AHCT125N",
+    "left": 1427.76,
+    "right": 1542.24,
+    "top": 650,
+    "bottom": 677.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "SN74AHCT125N / PDIP-14",
+    "left": 1236,
+    "right": 1454.47,
+    "top": 773,
+    "bottom": 795.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "R1 / R2 / C1 / C2",
+    "left": 76,
+    "right": 245.12,
+    "top": 873,
+    "bottom": 900.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "R1 / R2",
+    "left": 177.12,
+    "right": 232.88,
+    "top": 954,
+    "bottom": 975.25,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "C1 / C2",
+    "left": 452,
+    "right": 504.8,
+    "top": 962,
+    "bottom": 982.0,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "+",
+    "left": 380,
+    "right": 393.16,
+    "top": 955,
+    "bottom": 983.75,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "330 \u03a9; 100 k\u03a9; 100 nF; 1000 \u00b5F / 10 V",
+    "left": 76,
+    "right": 385.77,
+    "top": 1111,
+    "bottom": 1133.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "M1 / M2 \u00b7 Soft ball",
+    "left": 656,
+    "right": 850.7,
+    "top": 873,
+    "bottom": 900.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Outer sleeve + separately sealed air bladder",
+    "left": 656,
+    "right": 1026.23,
+    "top": 1111,
+    "bottom": 1133.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "M3 / M4 / M5 \u00b7 Air path",
+    "left": 1236,
+    "right": 1483.0,
+    "top": 873,
+    "bottom": 900.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Tube + sealed tee/valve + neck adaptor",
+    "left": 1236,
+    "right": 1564.27,
+    "top": 1111,
+    "bottom": 1133.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "M6 \u00b7 Light neck cap",
+    "left": 76,
+    "right": 285.89,
+    "top": 1211,
+    "bottom": 1238.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Translucent diffuser; protected soldering",
+    "left": 76,
+    "right": 420.23,
+    "top": 1449,
+    "bottom": 1471.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "M7 / M8 \u00b7 Pod + mounting",
+    "left": 656,
+    "right": 934.3,
+    "top": 1211,
+    "bottom": 1238.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "PROTECTED POD",
+    "left": 829.09,
+    "right": 990.91,
+    "top": 1332,
+    "bottom": 1357.0,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Rigid enclosure, retention and strain relief",
+    "left": 656,
+    "right": 1010.69,
+    "top": 1449,
+    "bottom": 1471.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Harness / USB / switches",
+    "left": 1236,
+    "right": 1505.7,
+    "top": 1211,
+    "bottom": 1238.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "W1/W2/W3; J1/J_PWR; SW1/SW2/SW3",
+    "left": 1236,
+    "right": 1547.28,
+    "top": 1449,
+    "bottom": 1471.5,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "09-component-atlas",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1572,
+    "bottom": 1593.25,
+    "width": 1800,
+    "height": 1620
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "10 / Light harness and control buttons",
+    "left": 54,
+    "right": 700.7,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Defined connector cavity numbers \u2022 verify the purchased connector with a continuity meter",
+    "left": 54,
+    "right": 866.92,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "J1 \u00b7 electrical net diagram, not a universal connector mating-face view",
+    "left": 95,
+    "right": 1000.11,
+    "top": 224,
+    "bottom": 256.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "POD SIDE",
+    "left": 633.64,
+    "right": 726.36,
+    "top": 278,
+    "bottom": 303.0,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "BALL SIDE",
+    "left": 960.32,
+    "right": 1059.68,
+    "top": 278,
+    "bottom": 303.0,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "5V_SYS",
+    "left": 98,
+    "right": 175.3,
+    "top": 360,
+    "bottom": 388.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "1",
+    "left": 673.42,
+    "right": 686.58,
+    "top": 362,
+    "bottom": 390.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "1",
+    "left": 1003.42,
+    "right": 1016.58,
+    "top": 362,
+    "bottom": 390.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "L1 PWR + C2 positive",
+    "left": 1254,
+    "right": 1467.73,
+    "top": 361,
+    "bottom": 388.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "GND",
+    "left": 98,
+    "right": 150.2,
+    "top": 467,
+    "bottom": 495.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "2",
+    "left": 673.42,
+    "right": 686.58,
+    "top": 469,
+    "bottom": 497.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "2",
+    "left": 1003.42,
+    "right": 1016.58,
+    "top": 469,
+    "bottom": 497.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "L1 GND + C2 negative",
+    "left": 1254,
+    "right": 1477.91,
+    "top": 468,
+    "bottom": 495.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "U3 pin 3 / 1Y",
+    "left": 98,
+    "right": 239.09,
+    "top": 574,
+    "bottom": 602.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "3",
+    "left": 673.42,
+    "right": 686.58,
+    "top": 576,
+    "bottom": 604.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "3",
+    "left": 1003.42,
+    "right": 1016.58,
+    "top": 576,
+    "bottom": 604.75,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "R1 330 \u03a9 \u2192 L1 DIN",
+    "left": 1254,
+    "right": 1439.92,
+    "top": 575,
+    "bottom": 602.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Use cavity marks and a recorded photograph. Mirrored connector faces can reverse left/right order.",
+    "left": 94,
+    "right": 1070.84,
+    "top": 682,
+    "bottom": 708.25,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "SW1 \u00b7 relaxed zero request",
+    "left": 94,
+    "right": 421.47,
+    "top": 810,
+    "bottom": 841.25,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "GPIO26 / J2.10",
+    "left": 96,
+    "right": 248.47,
+    "top": 875,
+    "bottom": 902.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "GND",
+    "left": 752,
+    "right": 800.8,
+    "top": 875,
+    "bottom": 902.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Normally open. Firmware internal pull-up: released HIGH, pressed LOW.",
+    "left": 94,
+    "right": 800.67,
+    "top": 939,
+    "bottom": 965.25,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Debounce in firmware. Check paired legs on four-leg tactile switches.",
+    "left": 94,
+    "right": 773.98,
+    "top": 968.82,
+    "bottom": 995.07,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "SW2 \u00b7 pause / stop request",
+    "left": 959,
+    "right": 1286.41,
+    "top": 810,
+    "bottom": 841.25,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "GPIO27 / J2.11",
+    "left": 961,
+    "right": 1113.47,
+    "top": 875,
+    "bottom": 902.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "GND",
+    "left": 1617,
+    "right": 1665.8,
+    "top": 875,
+    "bottom": 902.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Normally open. Firmware internal pull-up: released HIGH, pressed LOW.",
+    "left": 959,
+    "right": 1665.67,
+    "top": 939,
+    "bottom": 965.25,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Debounce in firmware. Check paired legs on four-leg tactile switches.",
+    "left": 959,
+    "right": 1638.98,
+    "top": 968.82,
+    "bottom": 995.07,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Route light wiring with the pressure tube",
+    "left": 94,
+    "right": 526.23,
+    "top": 1183,
+    "bottom": 1209.25,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Separate strain relief; no wires pierce the bladder. Disconnect power before",
+    "left": 94,
+    "right": 727.62,
+    "top": 1219,
+    "bottom": 1241.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "unplugging/replugging light.",
+    "left": 94,
+    "right": 339.23,
+    "top": 1244.56,
+    "bottom": 1267.06,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "These buttons are software requests",
+    "left": 956,
+    "right": 1339.84,
+    "top": 1183,
+    "bottom": 1209.25,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Zero only while relaxed. Pause halts exercise; SW3 is the separate portable boost",
+    "left": 956,
+    "right": 1634.88,
+    "top": 1219,
+    "bottom": 1241.5,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "ON/OFF switch.",
+    "left": 956,
+    "right": 1086.39,
+    "top": 1244.56,
+    "bottom": 1267.06,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "10-connectors-and-buttons",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1332,
+    "bottom": 1353.25,
+    "width": 1800,
+    "height": 1380
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "11 / Ball assembly and neck detail",
+    "left": 54,
+    "right": 624.39,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Exploded conceptual layers \u2022 manufacture the pressure seal separately from the removable soft cover",
+    "left": 54,
+    "right": 958.92,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "A \u00b7 sleeve and bladder assembly",
+    "left": 65,
+    "right": 491.83,
+    "top": 171,
+    "bottom": 204.75,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "M1 \u00b7 soft cover",
+    "left": 150.13,
+    "right": 309.87,
+    "top": 628,
+    "bottom": 655.5,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Approx. 68 mm OD / 3 mm wall.",
+    "left": 75,
+    "right": 388.61,
+    "top": 676,
+    "bottom": 702.25,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Removable opening or cover",
+    "left": 75,
+    "right": 357.53,
+    "top": 705.82,
+    "bottom": 732.07,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "halves; cosmetic seam kept away",
+    "left": 75,
+    "right": 400.27,
+    "top": 735.6400000000001,
+    "bottom": 761.8900000000001,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "from grip.",
+    "left": 75,
+    "right": 173.83,
+    "top": 765.4600000000002,
+    "bottom": 791.7100000000002,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "SEALED",
+    "left": 720.66,
+    "right": 819.34,
+    "top": 405,
+    "bottom": 438.75,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "AIR",
+    "left": 746.55,
+    "right": 793.45,
+    "top": 443,
+    "bottom": 476.75,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "M2 \u00b7 factory-sealed bladder",
+    "left": 621.08,
+    "right": 918.92,
+    "top": 628,
+    "bottom": 655.5,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Approx. 62 mm inflated OD. Joined",
+    "left": 588,
+    "right": 928.41,
+    "top": 676,
+    "bottom": 702.25,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "seam and neck are the airtight",
+    "left": 588,
+    "right": 889.05,
+    "top": 705.82,
+    "bottom": 732.07,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "enclosure; test before inserting.",
+    "left": 588,
+    "right": 901.52,
+    "top": 735.6400000000001,
+    "bottom": 761.8900000000001,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "fit inside",
+    "left": 464.24,
+    "right": 555.76,
+    "top": 375,
+    "bottom": 401.25,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "M6 \u00b7 serviceable light cap",
+    "left": 1143,
+    "right": 1456.75,
+    "top": 286,
+    "bottom": 317.25,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Translucent diffuser",
+    "left": 1306.49,
+    "right": 1493.51,
+    "top": 403,
+    "bottom": 428.0,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "L1 Jewel + R1 + C2",
+    "left": 1316.38,
+    "right": 1483.62,
+    "top": 560,
+    "bottom": 585.0,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Insulated retained collar",
+    "left": 1291.3,
+    "right": 1508.7,
+    "top": 687,
+    "bottom": 710.75,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "B \u00b7 sealed neck connection + independently retained light wiring",
+    "left": 65,
+    "right": 928.94,
+    "top": 831,
+    "bottom": 864.75,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "M2 soft neck",
+    "left": 153.62,
+    "right": 306.38,
+    "top": 976,
+    "bottom": 1006.0,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Actual purchased geometry",
+    "left": 113.47,
+    "right": 346.53,
+    "top": 1027,
+    "bottom": 1049.5,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "M5 matching adaptor",
+    "left": 474.27,
+    "right": 721.73,
+    "top": 981,
+    "bottom": 1009.75,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Barb / flange + seal + collar",
+    "left": 483.57,
+    "right": 712.43,
+    "top": 1026,
+    "bottom": 1048.5,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "M3 tube \u2192 M4 tee \u2192 U2 port",
+    "left": 848.78,
+    "right": 1171.22,
+    "top": 1049,
+    "bottom": 1079.0,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Strain relief holds the tube",
+    "left": 1371,
+    "right": 1644.58,
+    "top": 962,
+    "bottom": 989.5,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "jacket. The sensor port does",
+    "left": 1371,
+    "right": 1661.8,
+    "top": 993.24,
+    "bottom": 1020.74,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "not carry tug loads.",
+    "left": 1371,
+    "right": 1571.66,
+    "top": 1024.48,
+    "bottom": 1051.98,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Light harness outside air seal \u2192 pod J1",
+    "left": 641.59,
+    "right": 1036.41,
+    "top": 865,
+    "bottom": 891.25,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Do not choose adhesive by appearance",
+    "left": 95,
+    "right": 501.48,
+    "top": 1203,
+    "bottom": 1229.25,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Use material-compatible joining and supplier process. Test seam/neck fatigue and",
+    "left": 95,
+    "right": 786.91,
+    "top": 1239,
+    "bottom": 1261.5,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "sealing; a solid foam ball is not an air bladder.",
+    "left": 95,
+    "right": 479.39,
+    "top": 1264.56,
+    "bottom": 1287.06,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Fit mock-up before mold or enclosure",
+    "left": 952,
+    "right": 1343.59,
+    "top": 1203,
+    "bottom": 1229.25,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Validate sleeve resistance, cap clearance and tube exit. These drawings give assembly",
+    "left": 952,
+    "right": 1673.12,
+    "top": 1239,
+    "bottom": 1261.5,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "intent, not manufacturing tolerances.",
+    "left": 952,
+    "right": 1268.17,
+    "top": 1264.56,
+    "bottom": 1287.06,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "11-ball-fabrication-details",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1422,
+    "bottom": 1443.25,
+    "width": 1800,
+    "height": 1470
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "12 / Measurement and calibration bench",
+    "left": 54,
+    "right": 738.5,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "First characterize pressure and leakage \u2022 Newton estimates need an assembled-ball reference-load fixture",
+    "left": 54,
+    "right": 995.94,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "A \u00b7 compare a pressure reference through the service branch",
+    "left": 92,
+    "right": 906.34,
+    "top": 231,
+    "bottom": 264.75,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Pressure reference",
+    "left": 985.47,
+    "right": 1210.53,
+    "top": 305,
+    "bottom": 335.0,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Use consistent reference units",
+    "left": 977.35,
+    "right": 1218.65,
+    "top": 344,
+    "bottom": 365.25,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "U2 MPRLS",
+    "left": 1113.44,
+    "right": 1226.56,
+    "top": 456,
+    "bottom": 484.75,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "absolute pressure",
+    "left": 1089.96,
+    "right": 1250.04,
+    "top": 498,
+    "bottom": 521.75,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Record ambient, relaxed baseline, range, return, drift, response and leak-test conditions.",
+    "left": 91,
+    "right": 1003.94,
+    "top": 543,
+    "bottom": 570.5,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "B \u00b7 optional force-reference fixture (defined contact geometry)",
+    "left": 93,
+    "right": 932.42,
+    "top": 671,
+    "bottom": 704.75,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Known force gauge / load cell",
+    "left": 549,
+    "right": 900.94,
+    "top": 752,
+    "bottom": 782.0,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Controlled loading platen",
+    "left": 551,
+    "right": 813.58,
+    "top": 794,
+    "bottom": 821.5,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Fixed support + recorded orientation",
+    "left": 630,
+    "right": 1009.16,
+    "top": 990,
+    "bottom": 1017.5,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Collect loading/unloading pairs at varied",
+    "left": 1080,
+    "right": 1536.72,
+    "top": 753,
+    "bottom": 783.0,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "orientations, grip-like contacts and speeds. Fit a",
+    "left": 1080,
+    "right": 1617.22,
+    "top": 787.08,
+    "bottom": 817.08,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "model, then evaluate held-out observations.",
+    "left": 1080,
+    "right": 1577.08,
+    "top": 821.1600000000001,
+    "bottom": 851.1600000000001,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Fixture force is not automatically whole-hand grip force.",
+    "left": 1080,
+    "right": 1656.72,
+    "top": 944,
+    "bottom": 971.5,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Store model identity and error envelope.",
+    "left": 1080,
+    "right": 1498.86,
+    "top": 975.24,
+    "bottom": 1002.74,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Pressure headroom depends on baseline",
+    "left": 90,
+    "right": 513.83,
+    "top": 1149,
+    "bottom": 1175.25,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Sensor range: 0\u2013172.4 kPa absolute. Subtract actual relaxed pressure to find available",
+    "left": 90,
+    "right": 811.05,
+    "top": 1185,
+    "bottom": 1207.5,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "squeeze headroom; retain margin.",
+    "left": 90,
+    "right": 381.98,
+    "top": 1210.56,
+    "bottom": 1233.06,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Separate zero and calibration",
+    "left": 949,
+    "right": 1255.94,
+    "top": 1149,
+    "bottom": 1175.25,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Relaxed zero removes the current baseline. It does not validate Newton estimates,",
+    "left": 949,
+    "right": 1642.58,
+    "top": 1185,
+    "bottom": 1207.5,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "orientation response or clinical strength.",
+    "left": 949,
+    "right": 1291.86,
+    "top": 1210.56,
+    "bottom": 1233.06,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "12-pressure-and-calibration-bench",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1292,
+    "bottom": 1313.25,
+    "width": 1800,
+    "height": 1340
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "13 / Exact controller header map",
+    "left": 54,
+    "right": 604.48,
+    "top": 27,
+    "bottom": 69.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "ESP32-DevKitC V4 / WROOM-32E \u2022 top view, antenna at top and micro-USB at bottom",
+    "left": 54,
+    "right": 806.52,
+    "top": 83,
+    "bottom": 106.75,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "STB-R1",
+    "left": 1669.58,
+    "right": 1735.0,
+    "top": 38,
+    "bottom": 63.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "ANTENNA / KEEP CLEAR",
+    "left": 794.96,
+    "right": 1005.04,
+    "top": 287,
+    "bottom": 309.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "MICRO-USB",
+    "left": 837.15,
+    "right": 962.85,
+    "top": 1288,
+    "bottom": 1315.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "J2",
+    "left": 549.26,
+    "right": 572.74,
+    "top": 177,
+    "bottom": 209.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "J3",
+    "left": 1227.26,
+    "right": 1250.74,
+    "top": 177,
+    "bottom": 209.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "01 \u00b7 3V3",
+    "left": 585.81,
+    "right": 652.0,
+    "top": 354,
+    "bottom": 376.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "U2 VIN",
+    "left": 100,
+    "right": 168.81,
+    "top": 352,
+    "bottom": 377.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "01 \u00b7 GND",
+    "left": 1148,
+    "right": 1222.73,
+    "top": 354,
+    "bottom": 376.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Common GND",
+    "left": 1410,
+    "right": 1550.44,
+    "top": 352,
+    "bottom": 377.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "02 \u00b7 EN",
+    "left": 593.5,
+    "right": 652.0,
+    "top": 398,
+    "bottom": 420.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 396,
+    "bottom": 421.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "02 \u00b7 IO23",
+    "left": 1148,
+    "right": 1223.56,
+    "top": 398,
+    "bottom": 420.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 396,
+    "bottom": 421.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "03 \u00b7 VP",
+    "left": 595.52,
+    "right": 652.0,
+    "top": 442,
+    "bottom": 464.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 440,
+    "bottom": 465.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "03 \u00b7 IO22",
+    "left": 1148,
+    "right": 1223.56,
+    "top": 442,
+    "bottom": 464.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "U2 SCL",
+    "left": 1410,
+    "right": 1476.81,
+    "top": 440,
+    "bottom": 465.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "04 \u00b7 VN",
+    "left": 592.72,
+    "right": 652.0,
+    "top": 486,
+    "bottom": 508.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 484,
+    "bottom": 509.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "04 \u00b7 TX",
+    "left": 1148,
+    "right": 1203.36,
+    "top": 486,
+    "bottom": 508.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 484,
+    "bottom": 509.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "05 \u00b7 IO34",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 530,
+    "bottom": 552.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 528,
+    "bottom": 553.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "05 \u00b7 RX",
+    "left": 1148,
+    "right": 1204.55,
+    "top": 530,
+    "bottom": 552.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 528,
+    "bottom": 553.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "06 \u00b7 IO35",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 574,
+    "bottom": 596.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 572,
+    "bottom": 597.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "06 \u00b7 IO21",
+    "left": 1148,
+    "right": 1223.56,
+    "top": 574,
+    "bottom": 596.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "U2 SDA",
+    "left": 1410,
+    "right": 1480.86,
+    "top": 572,
+    "bottom": 597.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "07 \u00b7 IO32",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 618,
+    "bottom": 640.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 616,
+    "bottom": 641.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "07 \u00b7 GND",
+    "left": 1148,
+    "right": 1222.73,
+    "top": 618,
+    "bottom": 640.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Common GND",
+    "left": 1410,
+    "right": 1550.44,
+    "top": 616,
+    "bottom": 641.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "08 \u00b7 IO33",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 662,
+    "bottom": 684.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 660,
+    "bottom": 685.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "08 \u00b7 IO19",
+    "left": 1148,
+    "right": 1223.56,
+    "top": 662,
+    "bottom": 684.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 660,
+    "bottom": 685.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "09 \u00b7 IO25",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 706,
+    "bottom": 728.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 704,
+    "bottom": 729.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "09 \u00b7 IO18",
+    "left": 1148,
+    "right": 1223.56,
+    "top": 706,
+    "bottom": 728.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "U3 pin 2",
+    "left": 1410,
+    "right": 1490.03,
+    "top": 704,
+    "bottom": 729.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "10 \u00b7 IO26",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 750,
+    "bottom": 772.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "SW1 zero",
+    "left": 100,
+    "right": 189.83,
+    "top": 748,
+    "bottom": 773.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "10 \u00b7 IO5",
+    "left": 1148,
+    "right": 1213.27,
+    "top": 750,
+    "bottom": 772.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 748,
+    "bottom": 773.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "11 \u00b7 IO27",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 794,
+    "bottom": 816.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "SW2 pause",
+    "left": 100,
+    "right": 206.61,
+    "top": 792,
+    "bottom": 817.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "11 \u00b7 IO17",
+    "left": 1148,
+    "right": 1223.56,
+    "top": 794,
+    "bottom": 816.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 792,
+    "bottom": 817.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "12 \u00b7 IO14",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 838,
+    "bottom": 860.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 836,
+    "bottom": 861.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "12 \u00b7 IO16",
+    "left": 1148,
+    "right": 1223.56,
+    "top": 838,
+    "bottom": 860.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 836,
+    "bottom": 861.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "13 \u00b7 IO12",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 882,
+    "bottom": 904.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 880,
+    "bottom": 905.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "13 \u00b7 IO4",
+    "left": 1148,
+    "right": 1213.27,
+    "top": 882,
+    "bottom": 904.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 880,
+    "bottom": 905.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "14 \u00b7 GND",
+    "left": 577.27,
+    "right": 652.0,
+    "top": 926,
+    "bottom": 948.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Common GND",
+    "left": 100,
+    "right": 240.44,
+    "top": 924,
+    "bottom": 949.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "14 \u00b7 IO0",
+    "left": 1148,
+    "right": 1213.27,
+    "top": 926,
+    "bottom": 948.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 924,
+    "bottom": 949.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "15 \u00b7 IO13",
+    "left": 576.44,
+    "right": 652.0,
+    "top": 970,
+    "bottom": 992.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 968,
+    "bottom": 993.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "15 \u00b7 IO2",
+    "left": 1148,
+    "right": 1213.27,
+    "top": 970,
+    "bottom": 992.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 968,
+    "bottom": 993.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "16 \u00b7 D2",
+    "left": 593.77,
+    "right": 652.0,
+    "top": 1014,
+    "bottom": 1036.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 1012,
+    "bottom": 1037.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "16 \u00b7 IO15",
+    "left": 1148,
+    "right": 1223.56,
+    "top": 1014,
+    "bottom": 1036.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 1012,
+    "bottom": 1037.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "17 \u00b7 D3",
+    "left": 593.77,
+    "right": 652.0,
+    "top": 1058,
+    "bottom": 1080.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 1056,
+    "bottom": 1081.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "17 \u00b7 D1",
+    "left": 1148,
+    "right": 1206.23,
+    "top": 1058,
+    "bottom": 1080.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 1056,
+    "bottom": 1081.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "18 \u00b7 CMD",
+    "left": 576.36,
+    "right": 652.0,
+    "top": 1102,
+    "bottom": 1124.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 100,
+    "right": 265.84,
+    "top": 1100,
+    "bottom": 1125.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "18 \u00b7 D0",
+    "left": 1148,
+    "right": 1206.23,
+    "top": 1102,
+    "bottom": 1124.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 1100,
+    "bottom": 1125.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "19 \u00b7 5V",
+    "left": 596.11,
+    "right": 652.0,
+    "top": 1146,
+    "bottom": 1168.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "5V_SYS",
+    "left": 100,
+    "right": 167.2,
+    "top": 1144,
+    "bottom": 1169.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "19 \u00b7 CLK",
+    "left": 1148,
+    "right": 1214.75,
+    "top": 1146,
+    "bottom": 1168.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Unused in STB-R1",
+    "left": 1410,
+    "right": 1575.84,
+    "top": 1144,
+    "bottom": 1169.0,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Use header numbers and board silkscreen",
+    "left": 92,
+    "right": 531.58,
+    "top": 1358,
+    "bottom": 1384.25,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "A 30-pin clone has different positions. GPIO numbers are not header cavity numbers.",
+    "left": 92,
+    "right": 809.0,
+    "top": 1394,
+    "bottom": 1416.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Reserve D0\u2013D3 / CMD / CLK for flash.",
+    "left": 92,
+    "right": 403.8,
+    "top": 1419.56,
+    "bottom": 1442.06,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Single controller power source",
+    "left": 957,
+    "right": 1275.75,
+    "top": 1358,
+    "bottom": 1384.25,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "USB powers wired mode; external 5V header powers portable mode. Disconnect boost",
+    "left": 957,
+    "right": 1685.5,
+    "top": 1394,
+    "bottom": 1416.5,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "output before plugging controller USB.",
+    "left": 957,
+    "right": 1285.64,
+    "top": 1419.56,
+    "bottom": 1442.06,
+    "width": 1800,
+    "height": 1540
+  },
+  {
+    "sheet": "13-controller-header-map",
+    "text": "Manufacturer photos: Adafruit / Espressif. Vector assembly concept; dimensions are starting proposals.",
+    "left": 54,
+    "right": 875.52,
+    "top": 1492,
+    "bottom": 1513.25,
+    "width": 1800,
+    "height": 1540
+  }
+]

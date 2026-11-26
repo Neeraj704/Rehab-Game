@@ -1,0 +1,14 @@
+{
+  "planning": "deep",
+  "context_depth": "dependency",
+  "verification_depth": "impact",
+  "delegation": "none",
+  "reason_codes": ["concrete-hardware-architecture", "power-and-pinout-dependencies", "multiple-svg-artifacts", "component-provenance", "physical-validation-pending"],
+  "decision": {
+    "action": "Prepare a recommended ESP32-DevKitC V4, Adafruit MPRLS, and NeoPixel Jewel assembly, with separately selected USB and battery power modes.",
+    "reason": "The user requests detailed build/connection documents and a master SVG matching the dropped wiring-diagram reference.",
+    "status": "reference design; exact owned parts and pressure/force validation remain unconfirmed",
+    "evidence": ["Dropped Image.png inspected", "Existing project requirements read", "Official component guides and TI level-shifter datasheet retrieved"],
+    "allowed_by_contract": true
+  }
+}

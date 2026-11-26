@@ -1,0 +1,60 @@
+{
+  "design_id": "STB-R1",
+  "status": "Documented reference prototype; not assembled or physically validated",
+  "controller": {"part": "Espressif ESP32-DevKitC V4 with ESP32-WROOM-32E", "pins": {"3V3": "J2.1", "5V": "J2.19", "GND": "J2.14 or J3.1/J3.7", "GPIO21": "J3.6", "GPIO22": "J3.3", "GPIO18": "J3.9", "GPIO26": "J2.10", "GPIO27": "J2.11"}},
+  "components": [
+    {"id": "U1", "name": "ESP32-DevKitC V4 / ESP32-WROOM-32E", "quantity": 1, "group": "core", "role": "3.3 V logic, pressure sampling, LEDs, USB serial or BLE"},
+    {"id": "U2", "name": "Adafruit MPRLS breakout, PID 3965", "quantity": 1, "group": "core", "role": "0–25 psi absolute pressure; I2C address 0x18; ported sensor"},
+    {"id": "U3", "name": "TI SN74AHCT125N, PDIP-14", "quantity": 1, "group": "core", "role": "3.3 V to 5 V NeoPixel data buffer"},
+    {"id": "L1", "name": "Adafruit NeoPixel Jewel RGB, PID 2226", "quantity": 1, "group": "core", "role": "7 RGB pixels; 5 V; light under diffuser at ball neck"},
+    {"id": "R1", "name": "330 ohm resistor, 0.25 W", "quantity": 1, "group": "core", "role": "Series data resistor close to Jewel DIN"},
+    {"id": "R2", "name": "100 kilohm resistor, 0.25 W", "quantity": 1, "group": "core", "role": "Pull U3 input 1A low during controller reset"},
+    {"id": "C1", "name": "100 nF ceramic capacitor", "quantity": 1, "group": "core", "role": "U3 supply decoupling, pins 14 to 7"},
+    {"id": "C2", "name": "1000 microfarad electrolytic capacitor, 10 V", "quantity": 1, "group": "core", "role": "LED rail buffer; positive to 5 V, negative to GND"},
+    {"id": "SW1", "name": "Normally-open momentary button", "quantity": 1, "group": "optional-controls", "role": "GPIO26 to GND: relaxed-ball zero request"},
+    {"id": "SW2", "name": "Normally-open momentary button", "quantity": 1, "group": "optional-controls", "role": "GPIO27 to GND: pause/stop request"},
+    {"id": "P1", "name": "Adafruit PowerBoost 1000C, PID 2465", "quantity": 1, "group": "portable-only", "role": "Load-sharing charger and approximately 5.2 V boost"},
+    {"id": "B1", "name": "Adafruit protected 3.7 V 2500 mAh LiPo, PID 328", "quantity": 1, "group": "portable-only", "role": "1 A charge-compatible battery; keep in protected pod"},
+    {"id": "SW3", "name": "SPST slide switch", "quantity": 1, "group": "portable-only", "role": "P1 EN to GND: closed = boost OFF; open = ON"},
+    {"id": "J1", "name": "Keyed 3-position ball-light connector", "quantity": 1, "group": "assembly", "role": "Defined harness cavity order: 1=5 V, 2=GND, 3=buffered DATA"},
+    {"id": "J_PWR", "name": "Keyed 2-position removable boost-output connector pair", "quantity": 1, "group": "portable-only", "role": "Defined 1=boosted 5 V, 2=GND; physically unplug to isolate P1 before U1 USB"},
+    {"id": "M1", "name": "Soft silicone outer sleeve", "quantity": 1, "group": "mechanical", "role": "Nominal starting concept 68 mm OD, 3 mm wall; validate fit/resistance"},
+    {"id": "M2", "name": "Presealed elastic TPU/silicone air bladder with neck", "quantity": 1, "group": "mechanical", "role": "Nominal 62 mm inflated OD; not a drilled solid foam ball"},
+    {"id": "M3", "name": "Pressure tube, approximately 3/32 inch ID", "quantity": 1, "group": "mechanical", "role": "Fit test on 2.5 mm sensor port; approximately 150–300 mm initial length"},
+    {"id": "M4", "name": "Matching low-volume tee + capped service valve", "quantity": 1, "group": "mechanical", "role": "Fill/relax adjustment; branch remains sealed during use"},
+    {"id": "M5", "name": "Bladder neck adaptor and compression collar", "quantity": 1, "group": "mechanical", "role": "Airtight hose interface matched to the actual bladder"},
+    {"id": "M6", "name": "Translucent diffuser and neck light mount", "quantity": 1, "group": "mechanical", "role": "Protect 23 mm Jewel outside active squeeze region"},
+    {"id": "M7", "name": "Prototype electronics enclosure with strain relief", "quantity": 1, "group": "mechanical", "role": "Starting envelope 130 × 95 × 35 mm; measure actual parts before fabrication"},
+    {"id": "M8", "name": "Standoffs, screws, insulation, hook-and-loop strap", "quantity": "as required", "group": "assembly", "role": "Secure boards and battery without squeeze/compression loads"},
+    {"id": "W1", "name": "Data-capable USB micro-B cable", "quantity": 1, "group": "wired-only", "role": "Laptop to U1; sole controller power input in wired mode"},
+    {"id": "W2", "name": "Regulated 5 V / 2 A USB supply + charging cable", "quantity": 1, "group": "portable-only", "role": "Charge through P1 micro-USB with B1 attached"},
+    {"id": "W3", "name": "22–24 AWG power wire, 26–28 AWG signal wire, headers/protoboard", "quantity": "as required", "group": "assembly", "role": "Short secured connections; soldered assembly after bench validation"}
+  ],
+  "nets": [
+    {"name": "3V3", "color": "#db8b18", "pins": ["U1.3V3", "U2.VIN"]},
+    {"name": "GND", "color": "#344459", "pins": ["U1.GND", "U2.GND", "U3.1", "U3.5", "U3.7", "U3.9", "U3.12", "R2.2", "C1.2", "C2.-", "J1.2", "L1.GND", "SW1.2", "SW2.2"]},
+    {"name": "SDA", "color": "#16a6a1", "pins": ["U1.GPIO21", "U2.SDA"]},
+    {"name": "SCL", "color": "#3e76d1", "pins": ["U1.GPIO22", "U2.SCL"]},
+    {"name": "DATA_3V3", "color": "#38a367", "pins": ["U1.GPIO18", "U3.2", "R2.1"]},
+    {"name": "DATA_5V", "color": "#38a367", "pins": ["U3.3", "J1.3", "R1.1"]},
+    {"name": "DATA_DIN", "color": "#38a367", "pins": ["R1.2", "L1.DIN"]},
+    {"name": "5V_SYS", "color": "#d75a60", "pins": ["U1.5V", "U3.4", "U3.10", "U3.13", "U3.14", "C1.1", "C2.+", "J1.1", "L1.PWR"]},
+    {"name": "ZERO", "color": "#987ab3", "pins": ["U1.GPIO26", "SW1.1"]},
+    {"name": "PAUSE", "color": "#987ab3", "pins": ["U1.GPIO27", "SW2.1"]}
+  ],
+  "not_connected": ["U2.3Vo", "U2.RST", "U2.EOC", "U3.6", "U3.8", "U3.11", "L1.DOUT"],
+  "portable_nets": [
+    {"name": "BOOST_POWER", "pins": ["P1.5V", "J_PWR.1", "U1.5V", "5V_SYS"]},
+    {"name": "BOOST_GND", "pins": ["P1.GND", "J_PWR.2", "U1.GND", "GND", "SW3.2"]},
+    {"name": "BOOST_ENABLE", "pins": ["P1.EN", "SW3.1"]},
+    {"name": "BATTERY", "pins": ["B1.JST_PH", "P1.JST_BAT"]}
+  ],
+  "power_modes": {
+    "wired": "Laptop USB to U1; P1 output physically disconnected from 5V_SYS. USB-derived U1 5 V header feeds LED rail. Verify available USB current and limit brightness.",
+    "portable": "B1 to P1 JST; P1 boosted output to U1 5 V/GND; U1 USB port disconnected; BLE carries game data. Charge only at P1 micro-USB.",
+    "programming": "Disconnect P1 output from U1 before plugging U1 USB into a computer. Do not combine controller power inputs."
+  },
+  "pneumatic_path": ["M2 bladder", "M5 sealed neck adaptor", "M3 tube", "M4 tee", "U2 metal pressure port"],
+  "pneumatic_branch": "M4 tee → service valve with sealed cap; closed during measurement",
+  "operating_assumptions": {"initial_pixel_brightness_limit": "32/255, engineering starting limit to be checked against measured power", "pixel_count": 7, "pressure_mode": "Absolute pressure and relaxed-ball delta; Newton estimate only after assembled-ball calibration", "sample_rate_start": "30–50 valid samples/s proposed; measure actual conversion and transport timing"}
+}

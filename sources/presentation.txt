@@ -1,0 +1,304 @@
+     Smart Hand
+Rehabilitation Game
+  A smart therapy ball that turns grip
+   exercises into an adaptive game.
+
+
+
+
+          MISTHI VISHWAKARMA   UPASANA MALIK   7TH SEMESTER   DESIGN OF INTELLIGENT DEVICES
+             What Are Intelligent Devices?
+
+
+A smart device can collect, process, and transmit data.
+It adds the ability to sense conditions, interpret
+information, make a decision/ adaptation & respond.
+They are seen almost everywhere in industries from smart
+manufacturing to healthcare, helping to automate
+processes, improving efficiency.
+          How do Intelligent Devices
+                      help us in daily life?
+                                               2 PROCESS AND DECIDE
+       1 SENSE AND GATHER
+                                                        The device's
+      Sensors collect information
+                                                 processor/microcontroller
+        from the surroundings.
+                                             understands the information and
+    (e.g., temperature, movement,
+                                            decides what to do with rule-based
+                audio).
+                                                logic or more advanced AI.
+
+
+
+
+     4 NETWORK INTERACTION                     3 ACT OR COMMUNICATE
+ Exchanges data with other systems                The device either does
+using wireless links or IoT platforms for     something physically or sends
+   integration, updates, and remote          information to cloud, platforms,
+                 control.                            or peer devices.
+                Intelligent Devices in
+           Interactive Rehabilitation
+
+Intelligent technology can turn physical exercises into
+interactive activities.
+ Sensors measure a user's movement or force, while
+software processes the input and provides feedback
+through a digital game.
+
+                                  How it works:
+
+
+
+      Physical Exercise → Sensor Input → Software Processing → Game Feedback
+                          Existing Product 01:
+                     PLAYBALL by PLAYWORK
+Smart PLAYBALL
+
+Purpose
+Combines a therapy ball with sensors and interactive games
+to support physical, functional and cognitive rehabilitation.
+
+What It Does
+  Measures applied force and movement.
+  Translates ball actions into game controls.
+  Provides visual and auditory feedback.
+  Records performance and tracks progress.
+  Offers games with personalised settings.
+                              Existing Product 01:
+                         PLAYBALL by PLAYWORK
+How It Works
+
+
+          User squeezes or moves the ball
+
+
+
+  Integrated sensors measure force and movement
+
+
+
+            Software interprets the input
+
+
+
+ Interactive game + Feedback + Performance records
+                        Existing Product 01:
+                    PLAYBALL by PLAYWORK
+KeyTakeaways
+
+   Physical exercise can directly control a digital game.
+   Sensors can measure more than just whether an
+   exercise was performed.
+   Games can be personalised to the user's ability.
+
+
+Opportunity For Our Redesign
+
+To a more compact, hand-focused product built around
+grip force, with a clear exercise goal and an adaptive
+game experience.
+                 EXISTING PRODUCT 02:
+                           SPHERO MINI
+
+Sphero Mini
+
+Purpose
+A compact programmable robotic ball designed for
+play, games and learning to code.
+
+What It Does
+  Connects to compatible devices through Bluetooth.
+  Uses a gyroscope and accelerometer to sense movement.
+  Includes programmable LED lights.
+  Supports games and coding activities through its apps.
+                    EXISTING PRODUCT 02:
+                               SPHERO MINI
+KeyTakeaways
+ A small, approachable product can make
+ technology feel playful.
+ Simple physical interactions can create
+ immediate digital responses.
+ A product can be supported by software and
+ custom game experiences.
+
+Opportunity For Our Redesign
+ Measure grip force instead of just movement through
+ the sensor-based interaction.
+ Link squeeze force strength to game actions and
+ predefined exercise targets.
+ Design it around tracking repetitions and performance,
+ with game difficulty adjusted.
+                  What are we taking from
+                                each product?
+
+FEATURE             PLAYBALL                 SPHERO MINI        OUR PROPOSED REDESIGN
+
+  Core                                                            Hand-strengthening
+              Interactive rehabilitation    Play and coding
+ purpose                                                          exercise through a game
+
+  Physical                                 Robotic movement
+               Force and movement                                     Squeezing force
+interaction                                and motion sensing
+
+   Digital                                 Interactive games         Game action based
+               Rehabilitation games
+ response                                   and robot control         on squeeze force
+
+ Progress                                  Primarily play and       Force, repetitions and
+               Performance tracking
+ tracking                                   coding features        performance over time
+
+                Personalised game            Programmable        Proposed adjustment of force
+Adaptation
+                     settings                  behaviour        targets based on performance
+                 What Is Physiotherapy?
+
+Physiotherapy focuses on restoring movement and function through exercises,
+assessment, manual therapy, and other treatment techniques.
+
+
+How Does Physiotherapy Inform Our Design?
+
+Hand and wrist rehabilitation involves repeated, controlled exercises
+to improve or maintain grip strength and hand function.
+Our concept explores a sensor-based smart therapy ball that
+translates squeezes into game actions, tracks performance, and
+adapts difficulty within physiotherapist-approved limits.
+                                   Target users
+1. People recovering from hand or wrist injuries
+Children, adolescents and adults who have been advised to
+perform grip exercises after an injury or period of immobilisation.
+2. Older adults
+People who may experience reduced grip strength or hand function
+and have been advised to do appropriate strengthening exercises.
+3. Post-surgery patients
+People recovering from hand or wrist surgery, once their treating
+clinician permits squeezing exercises.
+
+4. People undergoing physiotherapy
+Patients who need structured repetitions, feedback and a way to
+observe their exercise performance.
+                            Problems Faced
+1. Repetitive exercises can feel monotonous
+Squeezing a therapy ball repeatedly may offer little variety or stimulation by itself.
+2. Limited immediate feedback
+Users may not know whether their squeeze has reached the prescribed force target.
+3. Exercise intensity needs individualisation
+The same target may not suit different users or different stages of recovery.
+4. Progress may be difficult to visualise
+Recording force and repetitions could help users and therapists review performance
+over time.
+5. Exercise needs a clear, motivating goal
+A simple game can turn each repetition into a task with an immediate response.
+                     Problem Statement
+
+The Problem
+Hand-strengthening exercises can involve repeated squeezing, but users
+may have limited immediate feedback on the force they apply, while tracking
+their performance across sessions can be challenging.
+
+
+Design opportunity
+To explore a compact, hand-held smart therapy ball that measures grip force,
+translates it into an interactive game and adjusts game difficulty within
+clinician-approved limits according to the user's performance.
+                        CONCEPT OVERVIEW
+
+The aim is to design and develop a compact, soft, hand-held device for
+interactive hand-strengthening exercises.
+The device connects physical squeezing with a digital game on a laptop
+or tablet.
+Users interact with the game by squeezing the ball to perform actions and
+achieve goals.
+The concept combines physical exercise, playful interaction, and
+digital feedback in one system.
+It is intended to make repetitive exercises more engaging while supporting
+guided hand-physiotherapy routines.
+       The Three C’s of Our Concept
+1.COLLECT
+  Squeeze force or relative pressure
+  Number of repetitions
+  Duration of each squeeze
+
+2.COMPUTE
+  Interpret sensor readings
+  Compare squeeze input with a set target
+  Calculate performance and apply predefined game-difficulty rules
+
+3.COMMUNICATE
+  Game actions in response to squeezing
+  Visual or audio feedback on performance
+  Session summaries showing repetitions and progress
+                        How Will It Work?
+                                           01 · User input
+                                     The user squeezes the ball.
+
+
+
+
+                                            02 · Sensing
+                                A force sensor measures the squeeze.
+
+
+
+
+                                           03 · Processing
+                  A microcontroller reads the sensor data and sends it to the game.
+
+
+
+
+                                       04 · Game response
+            The character jumps or performs an action when the force reaches the target.
+
+
+
+
+                                  05 · Feedback and adaptation
+The game records attempts, shows results and adjusts its challenge according to the configured rules.
+          Example of the Adaptive Game
+
+Imagine a simple game where a character jumps over obstacles when
+the user squeezes the ball.
+
+Target Reached: Enough squeeze force makes the character jump over an
+obstacle.
+Target Not Reached: If the user does not reach the target force, the game
+provides feedback.
+Game Adapts: After several attempts, the game may adjust its target based on
+performance, within physiotherapist-approved limits.
+
+For example, if the target is 10 units of force but the user repeatedly reaches only 6–7,
+the game can lower its target to make it more achievable. However, any changes to
+the user's prescribed exercise level must follow rules approved by a physiotherapist.
+    What Makes Our Redesign Different?
+
+Hand-focused: prioritises grip and squeeze rather than full-body movement.
+Compact: intended to be portable and comfortable to hold.
+Force-based interaction: the strength of the squeeze directly affects the game.
+Adaptive gameplay: the challenge responds to recorded performance.
+Progress feedback: displays force readings, repetitions and performance trends.
+App/Game integration: a digital interface provides instructions, goals and results.
+ What all the Final System Includes
+
+PHYSICAL PRODUCT                     INTERACTIVE GAME
+
+Ergonomic squeezable ball, sensor      Force-controlled action, target
+integration, electronics enclosure     levels, success feedback and
+and assembly.                          adaptive difficulty.
+
+
+
+
+PROGRESS INTERFACE                   WORKING PROTOTYPE
+
+Force readings, completed              Sensor, microcontroller,
+repetitions and performance            communication and a functioning
+over time.                             demonstration game.
+               THANK
+                      YOU!!
+MISTHI VISHWAKARMA   UPASANA MALIK   7TH SEMESTER   DESIGN OF INTELLIGENT DEVICES
+

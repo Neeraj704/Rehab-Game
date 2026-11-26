@@ -1,0 +1,428 @@
+Best Practices | Adafruit NeoPixel Überguide | Adafruit Learning System
+Skip to main content
+Skip to article content
+Shop
+Learn
+Blog
+Forums
+IO
+LIVE!
+AdaBox
+toggle menu
+Search
+0
+Sign In
+|
+Create Account
+Playground
+New Guides
+Series
+Wishlists
+Shop
+Learn
+Blog
+Forums
+IO
+LIVE!
+AdaBox
+Sign In
+0
+Explore & Learn
+Learn Categories
+3D Printing
+AdaBox
+Adafruit Products
+Arduino Compatibles
+Breakout Boards
+Circuit Playground
+CircuitPython
+CLUE
+Community Support
+Components
+Crickit
+Customer & Partner Projects
+Development Boards
+Educators
+EL Wire/Tape/Panel
+Feather
+Gaming
+Hacks
+Internet of Things - IOT
+LCDs & Displays
+LEDs
+Machine Learning
+MakeCode
+Maker Business
+micro:bit
+Microcontrollers
+Programming
+Raspberry Pi
+Robotics & CNC
+Sensors
+STEMMA
+Tools
+Trellis
+Wearables
+Explore
+Groups to get your gears turning
+Explore Groups
+New Guides
+Playground
+Adafruit NeoPixel Überguide
+Best Practices
+Adafruit NeoPixel Überguide
+Everything you always wanted to know about Adafruit NeoPixels but were afraid to ask
+by
+Phillip Burgess
+published August 30, 2013, last edited October 06, 2026
+last major update July 21, 2026
+posted in
+LEDs
+Save
+New Favorite
+×
+Please
+sign in
+to include this guide in your list of favorites.
+You will be redirected back to this guide once you
+sign in
+, and can then save this guide as one of your favorites.
+Close
+Link Note
+Download
+The Magic of NeoPixels
+Form Factors
+NeoPixel Strips and Strands
+NeoPixel Rings
+NeoPixel Matrices
+NeoPixel Shields
+Other NeoPixel Shapes
+Seed Pixels
+Individual NeoPixels
+WWA White Pixels
+Basic Connections
+Best Practices
+Powering NeoPixels
+Logic Level Shifting
+Software
+Arduino Library Installation
+Arduino Library Use
+NeoMatrix Library
+Advanced Coding
+Python & CircuitPython
+Python Docs
+MakeCode
+Downloads
+Community Notes
+2
+Single page
+Feedback?  Corrections?
+Text View
+Guide Products
+view all
+Primary
+NeoPixel Stick - 8 x 5050 RGB LED with Integrated Drivers
+$5.95
+Add  to Cart
+Primary
+Adafruit NeoPixel Digital RGB LED Strip - Black 30 LED 5m
+$84.75
+Add  to Cart
+Primary
+NeoPixel Ring - 16 x 5050 RGB LED with Integrated Drivers
+$9.95
+Add  to Cart
+Primary
+Adafruit NeoPixel Digital RGB LED Strip 144 LED - 1m Black
+$59.95
+Add  to Cart
+Primary
+Adafruit NeoPixel Digital RGB LED Strip 144 LED - 1m White
+$59.95
+Add  to Cart
+Primary
+NeoPixel Ring - 24 x 5050 RGB LED with Integrated Drivers
+$16.95
+Add  to Cart
+Primary
+NeoPixel Ring - 12 x 5050 RGB LED with Integrated Drivers
+$8.95
+Add  to Cart
+Primary
+NeoPixel 1/4 60 Ring - 5050 RGB LED w/ Integrated Drivers
+$9.95
+Add  to Cart
+View product details
+1141
+Beginner
+Product guide
+😍
+17
+🔥
+14
+💕
+7
+💖
+8
+💡
+7
+🤯
+3
+🤗
+5
+👌
+6
+🙌
+4
+👍
+7
+😀
+5
+😎
+8
+😲
+7
+😻
+6
+✨
+5
+🥇
+4
+🌞
+9
+🌠
+7
+⚡️
+5
+🤖
+5
+👻
+7
+🍀
+5
+🍁
+11
+Best Practices
+Improper use can damage your NeoPixels. Before diving in, be aware of the following:
+Before connecting NeoPixels to any large power source (DC “wall wart” or even a large battery), add a
+capacitor
+(500–1000 µF at 6.3V or higher) across the + and – terminals as shown above. The capacitor buffers sudden changes in the current drawn by the strip.
+Place a
+300 to 500 Ohm resistor
+between the Arduino data output pin and the input to the first NeoPixel. The resistor should be at the end of the wire closest to the NeoPixel(s), not the microcontroller.
+Some products already incorporate this resistor…if you’re not sure, add one…there’s no harm in doubling up! Also, newer NeoPixels are less picky about this.
+Nothing’s needed at the “out” end of a strip…you can leave the data out “floating.”
+Try to
+minimize the distance
+between the Arduino and first pixel, so the signal is clear. A meter or two is usually no problem. Much longer and things can become unreliable.
+Individual NeoPixels can act as repeaters for long runs.
+Avoid connecting NeoPixels to a live circuit.
+If you simply
+must,
+always
+connect ground first
+, then +5V, then data. Disconnect in the reverse order.
+If powering the pixels with a separate supply, apply power to the pixels before applying power to the microcontroller. Otherwise they’ll try to power “parasitically” through the data line, which could spell trouble for the microcontroller.
+Observe the same precautions as you would for any
+static-sensitive
+part; ground yourself before handling, etc.
+NeoPixels powered by 5v ideally need a 5V data signal.
+If using a 3.3V microcontroller you must use a logic level shifter
+such as a
+74AHCT125
+or
+74HCT245
+.
+See the “Logic Level Shifting” page for more details.
+If you are powering your NeoPixels with 3.7v directly from a LiPoly cell, a 3.3v data signal is OK.
+Make sure that your connections are secure. Alligator clips do not make reliable connections to the tiny solder pads on NeoPixel rings. Better to solder a small pigtail wire to the ring and attach the alligator clips to that.
+If your microcontroller and NeoPixels are powered from two different sources (e.g. separate batteries for each),
+there
+must
+be a ground connection between the two.
+Some of our projects don’t make the above precautions…these are typically small battery-powered devices and power spikes aren’t a big concern.
+Any project with a lot pixels or a large power source should definitely include the power capacitor and data line resistor.
+NeoPixels are
+not
+intended for long-term permanent use such as room lighting…but here are some tips to make the most of it:
+It’s not clear what the
+mean time between failures
+(MTBF) is for NeoPixels, but we’ve seen figures of ≥50,000 hours
+quoted for similar addressable LEDs. On the surface this sounds phenomenal…that’s over
+5 years
+of 24/7 use…but it’s important to understand the term “mean” here. You may have seen MTBF used in hard drive specifications, but it’s also common in lighting and many other electronic components. Everything
+eventually
+has to give, and unfortunately there’s just no One True Number for this.
+The mean time is a statistical average, a point on the bell curve where
+most
+parts will expend their usable lifetime. But any bell curve has
+outliers
+— in this case, a small number of seemingly immortal components in one direction, and those meeting an early demise in the other.
+The “gotcha” with any sort of addressable LEDs is their “downstream” nature. If
+any
+pixel in a strand should fail,
+every
+pixel further down the line is also affected. Those subsequent pixels are not damaged by this…but until the failed pixel is replaced, they’re all but useless.
+In a typical hobby project with a meter of LEDs or a couple of NeoPixel rings, and run for an hour or two here and there, you’ll probably never encounter this issue…most of us never do.
+But when projects increase in scope…hundreds or
+thousands
+of pixels running
+continuously…
+the probability of a short-lifespan outlier appearing becomes more likely, almost inevitable.
+Nothing can
+eliminate
+this, but some best practices include:
+For large “wall power” installations, use high-quality power supplies with adjustment pots, configured for no higher than
+5V DC
+output.
+Do what you can to ensure
+airflow
+. All LEDs emit a small amount of heat, and LED strips in open air seem to fare better than enclosed strips stewing in their own warmth.
+Dry
+environments are preferable to humidity, even with the weatherproof covering of most LED strips.
+Design for quick
+replaceability
+in sections…for example, identical 1-meter sections with JST connectors at both ends. If any section has a failure (knocking out everything downstream), swap in a known-good spare, then troubleshoot the failed section on its own, perhaps reflowing a single bad pixel and then setting this strip aside as a future spare.
+Rather than one long LED run, design for
+shorter parallel runs
+, as is done with the
+Feather RP2040 SCORPIO
+, NeoPXL8 or Pixelblaze Output Expander. This will not reduce the number of failures
+at all,
+but
+limits the scope
+to a small distraction rather than the whole installation.
+The first failed pixel might be a statistical outlier, but take a look at that graph and notice something: this is the
+start
+of a
+ramp-up.
+More
+will
+follow, and at shorter intervals. For large-scale architectural installations, big “art cars” and so forth, it’s not uncommon to hear after about one year that maintenance becomes near constant.
+You may have seen elaborate retail window displays or theme park decorating that successfully uses large numbers of addressable LEDs. How is this done? Partly through the techniques listed above. Parallel runs
+localize
+any visual disturbance, modular
+replaceability
+allows quick overnight repairs, or a showpiece might simply be switched off until repaired. Mostly though: such setups are intended for
+limited runs:
+window displays might only be used for 2–3 months, and theme parks will redecorate annually for different seasons and events. We wish these things ran
+forever
+but
+large numbers
+just statistically work against us.
+Page last edited March 08, 2024
+Basic Connections
+Powering NeoPixels
+Related Guides
+Your browser does not support the video tag. This links to the guide NeoPixel Run LED Arcade Game.
+NeoPixel Run LED Arcade Game
+By
+Ruiz Brothers
+beginner
+33
+Your browser does not support the video tag. This links to the guide Sparkle Motion Skirt with 2D Mapping.
+Sparkle Motion Skirt with 2D Mapping
+By
+Erin St Blaine
+intermediate
+32
+Your browser does not support the video tag. This links to the guide Make it Glow: NeoPixel and LED Diffusion Tips & Tricks.
+Make it Glow: NeoPixel and LED Diffusion Tips & Tricks
+By
+Erin St Blaine
+beginner
+71
+Adafruit Sparkle Motion Stick
+By
+Liz Clark
+Product Guide
+6
+Your browser does not support the video tag. This links to the guide Motion-Reactive LED Devil Horns.
+Motion-Reactive LED Devil Horns
+By
+Erin St Blaine
+intermediate
+4
+Superhero Power Gauntlet
+By
+Richard Albritton
+beginner
+26
+Adafruit Feather RP2040 RFM95
+By
+Kattni Rembor
+Product Guide
+27
+TRON DISC
+By
+Ruiz Brothers
+beginner
+48
+Your browser does not support the video tag. This links to the guide LED NeoPixel Corset with Circuit Playground Express and MakeCode.
+LED NeoPixel Corset with Circuit Playground Express...
+By
+Erin St Blaine
+intermediate
+54
+Your browser does not support the video tag. This links to the guide LED Festival Coat with Mapping and WLED .
+LED Festival Coat with Mapping and WLED
+By
+Erin St Blaine
+intermediate
+26
+Your browser does not support the video tag. This links to the guide Sound Reactive Paper Lanterns with LedFx.
+Sound Reactive Paper Lanterns with LedFx
+By
+Erin St Blaine
+beginner
+55
+Your browser does not support the video tag. This links to the guide LEGO-Compatible Servo Mounts.
+LEGO-Compatible Servo Mounts
+By
+Ruiz Brothers
+beginner
+13
+Your browser does not support the video tag. This links to the guide Make It Glow - Your First NeoPixel Project.
+Make It Glow - Your First NeoPixel Project
+By
+Erin St Blaine
+beginner
+108
+micro:bit Lesson 3. NeoPixels with micro:bit
+By
+Simon Monk
+beginner
+22
+Your browser does not support the video tag. This links to the guide Knobby Sequencer.
+Knobby Sequencer
+By
+John Park
+intermediate
+18
+Create Wishlist
+×
+Title
+Description
+Close
+Search
+Search
+Categories
+Contact Us
+Tech Support Forums
+FAQs
+Shipping & Returns
+Freebies
+Terms of Service
+Privacy & Legal
+Website Accessibility
+LLMs.txt
+Theme: System
+About Us
+Press
+Educators
+Distributors
+Jobs
+Gift Cards
+"We understand human mental processes only slightly better than a fish understands swimming"
+John McCarthy
+A Minority and Woman-owned Business Enterprise (M/WBE)

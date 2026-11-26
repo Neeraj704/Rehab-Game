@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "date": "2026-11-12",
+  "scope": "Source preservation, research, and project context preparation only",
+  "validator": "Contract-based one-off structural/source audit executed after the final document changes",
+  "verdict": "PASS",
+  "checks_passed": 10,
+  "checks_failed": 0,
+  "evidence": {
+    "pdf_destination": "/home/neeraj/Desktop/Coding/Game/Smart Hand Rehabilitation Game.pdf",
+    "downloads_source_absent": true,
+    "pdf_pages": 21,
+    "pdf_bytes": 6553382,
+    "pdf_sha256": "3cb7bb3bfa04e66d2bf07e7ee2fd0ae20858ed788296b1fb6704ebe5d62bffb1",
+    "presentation_text_matches_fresh_extraction": true,
+    "presentation_page_delimiters": 21,
+    "source_sections_present": ["Audio 1", "Audio 2", "Audio 3", "Audio 4", "Written brief", "Pneumatic correction", "Gap correction"],
+    "reference_documents": 7,
+    "requirements_traced": 18,
+    "local_links_checked": 34,
+    "broken_local_links": 0,
+    "unbalanced_markdown_fences": 0,
+    "unexpected_product_implementation_files": 0
+  },
+  "criteria": [
+    {"criterion": "Move and preserve original PDF", "status": "passed", "evidence": "Destination, source absence, metadata, byte count, and recorded checksum checked"},
+    {"criterion": "Preserve all supplied source materials", "status": "passed", "evidence": "Fresh PDF extraction matches archive; transcript/brief/correction sections and key passages present"},
+    {"criterion": "Prepare linked full project references", "status": "passed", "evidence": "Seven topic documents, README, AGENTS, and source inventory exist"},
+    {"criterion": "Apply both user corrections", "status": "passed", "evidence": "Canonical context records pneumatic sensing and upper/lower gap failure"},
+    {"criterion": "Distinguish requirements, proposals, and unknowns", "status": "passed", "evidence": "Requirements/status/source tables, provisional recommendations, unavailable-source register, and calibration limitations recorded"},
+    {"criterion": "Validate links and preparation scope", "status": "passed", "evidence": "34 local links resolve; only documentation, PDF/text archive, and audit records were created"}
+  ],
+  "limits": [
+    "No original audio files were available; supplied text transcripts were reviewed.",
+    "No physical sensing, calibration, clinical-effectiveness, firmware, game runtime, or browser compatibility result is claimed.",
+    "Several component and product references were unavailable; their details remain explicitly unverified."
+  ]
+}

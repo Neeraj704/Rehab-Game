@@ -1,0 +1,25 @@
+{
+  "mode": "implement",
+  "objective": "Move and preserve the supplied PDF, understand the project sources, and prepare a source-backed project context for future tasks without starting product implementation.",
+  "acceptance_criteria": [
+    "The original 21-page PDF is in the Game directory and no longer at its Downloads source path.",
+    "The PDF text and all four supplied audio transcripts, the written brief, and both corrections are preserved.",
+    "Linked documents cover the project, requirements, hardware, gameplay, software/data, research, and unresolved decisions.",
+    "The pneumatic sensing and visible-gap gameplay corrections are reflected in the canonical context.",
+    "Confirmed requirements, research findings, proposals, and unknowns are distinguished; pressure is not represented as directly measured Newton force.",
+    "Local document links resolve and no product implementation or invented performance results are introduced."
+  ],
+  "non_goals": [
+    "Build a game, firmware, hardware assembly, or patient dataset.",
+    "Select a final sensor, framework, communication method, force range, or clinical exercise prescription.",
+    "Edit the original PDF."
+  ],
+  "risk": "low",
+  "budget": "balanced",
+  "allowed_write_scope": [
+    "/home/neeraj/Desktop/Coding/Game/",
+    "/home/neeraj/Downloads/Smart Hand Rehabilitation Game.pdf (user-authorized move only)",
+    "/tmp/smart-therapy-* (temporary research and PDF review artifacts)"
+  ],
+  "verification": "targeted structural/source validation"
+}

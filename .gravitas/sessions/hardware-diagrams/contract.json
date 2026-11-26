@@ -1,0 +1,17 @@
+{
+  "mode": "implement",
+  "objective": "Create detailed manufacturer-backed physical assembly and connection documentation, locally saved component images, standalone SVG detail sheets, and a combined master SVG for the smart therapy ball.",
+  "acceptance_criteria": [
+    "A concrete reference configuration and complete categorized bill of materials are documented with assumptions and exact pin connections.",
+    "Ball construction, airtight pressure path, sensor interface, light circuit, power alternatives, and integrated host feedback are documented and diagrammed.",
+    "Multiple self-contained SVGs and a master SVG are generated with locally saved component pictures and editable vector annotations.",
+    "Primary references support the specified sensor, controller, light, level-shifter, and power connections, with image provenance retained.",
+    "SVG XML, embedded images, component/net consistency, local documentation links, and rendered layouts are checked after the final relevant edits.",
+    "Existing historical sources are preserved and documentation distinguishes the proposed design from physical manufacturing or runtime validation."
+  ],
+  "allowed_write_scope": ["/home/neeraj/Desktop/Coding/Game/", "/tmp/therapy-wiring-*"],
+  "non_goals": ["Purchase parts", "Build or test physical hardware", "Prescribe clinical exercise forces", "Develop the game or firmware"],
+  "risk": "moderate",
+  "budget": "balanced",
+  "verification": "Source-backed design validation, net consistency, SVG render/layout review, and document-link validation"
+}
