@@ -13,7 +13,7 @@ def main():
     output = ROOT / 'deliverables'
     output.mkdir(exist_ok=True)
     paths = [ROOT / 'README.md', ROOT / 'Dropped Image.png', ROOT / 'Smart Hand Rehabilitation Game.pdf']
-    for directory in ['docs', 'assets', 'diagrams', 'design', 'sources', 'tools', 'tinkercad', 'procurement']:
+    for directory in ['docs', 'assets', 'diagrams', 'design', 'sources', 'tools', 'tinkercad', 'procurement', 'game']:
         paths.extend(p for p in (ROOT / directory).rglob('*') if p.is_file() and '__pycache__' not in p.parts and p.suffix != '.pyc')
     paths = sorted(set(paths))
     files = {str(p.relative_to(ROOT)): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}

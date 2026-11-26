@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1440" viewBox="0 0 2000 1440">
+<title>06 / Physical Pneumatic Ball Assembly (HX710B &amp; MPRLS) + Future MPRLS/PowerBoost Path</title>
+<desc>Identical airtight 3/32&quot; pneumatic hookup fits BOTH HX710B (Rs 150 now) and MPRLS (future upgrade)</desc>
+<defs><marker id="06-V5-future-mprls-powerboost-and-pneumatics-arr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="context-stroke"/></marker></defs>
+<rect x="0" y="0" width="2000" height="1440" rx="0" fill="#f5f6f8" stroke="none" stroke-width="2"/>
+<rect x="0" y="0" width="2000" height="110" rx="0" fill="#19354c" stroke="none" stroke-width="2"/>
+<text x="44" y="48" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="28" font-weight="700" fill="#ffffff" text-anchor="start">06 / Physical Pneumatic Ball Assembly (HX710B &amp; MPRLS) + Future MPRLS/PowerBoost Path</text>
+<text x="44" y="84" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15.5" font-weight="400" fill="#c7dce0" text-anchor="start">Identical airtight 3/32&quot; pneumatic hookup fits BOTH HX710B (Rs 150 now) and MPRLS (future upgrade)</text>
+<text x="1956" y="48" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="17.5" font-weight="700" fill="#9fd6cb" text-anchor="end">STB-R1 · Complete Versioned Build Pack</text>
+<text x="1956" y="80" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#ffd580" text-anchor="end">Pneumatic Build Guide + Sketch: V5_esp32_mprls_future.ino</text>
+<rect x="45" y="136" width="950" height="1265" rx="14" fill="#ffffff" stroke="#cfd8df" stroke-width="2"/>
+<text x="74" y="178" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" font-weight="700" fill="#19354c" text-anchor="start">A. Physical Ball, 3/32&quot; Tubing &amp; External Pod (Same for HX710B &amp; MPRLS!)</text>
+<text x="74" y="204" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#526575" text-anchor="start">Both HX710B and Adafruit MPRLS have a 2.5 mm pressure port — zero mechanical rework when upgrading!</text>
+<circle cx="250" cy="445" r="136" fill="#a7f3d0" stroke="#009688" stroke-width="4"/>
+<circle cx="250" cy="445" r="108" fill="#e0f2fe" stroke="#2979ff" stroke-width="3.5"/>
+<text x="250" y="435" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="16.5" font-weight="700" fill="#19354c" text-anchor="middle">SEALED AIR</text>
+<text x="250" y="461" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" fill="#2979ff" text-anchor="middle">BLADDER (M2)</text>
+<text x="250" y="487" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#526575" text-anchor="middle">~62 mm inflated</text>
+<text x="250" y="295" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="700" fill="#009688" text-anchor="middle">M1 · Soft Outer Sleeve (~68 mm OD)</text>
+<rect x="360" y="353" width="60" height="70" rx="12" fill="#fef08a" stroke="#d97706" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="390" y="391" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#19354c" text-anchor="middle">L1 (Opt.)</text>
+<text x="390" y="341" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#d97706" text-anchor="middle">M6 Cap (Skip if V1)</text>
+<path d="M 358,445 L 589,445" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+<path d="M 358,445 L 589,445" fill="none" stroke="#8e44ad" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="475" y="429" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#8e44ad" text-anchor="middle">M3 · 3/32&quot; Tube</text>
+<path d="M 390,423 L 390,507 L 655,507 L 655,575 L 725,575" fill="none" stroke="#ffffff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+<path d="M 390,423 L 390,507 L 655,507 L 655,575 L 725,575" fill="none" stroke="#2e9e5b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#06-V5-future-mprls-powerboost-and-pneumatics-arr)"/>
+<text x="480" y="527" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="700" fill="#2e9e5b" text-anchor="middle">J1 Harness (Only if Jewel wired)</text>
+<rect x="589" y="429" width="32" height="32" rx="6" fill="#f1f5f9" stroke="#8e44ad" stroke-width="3"/>
+<text x="605" y="450" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#8e44ad" text-anchor="middle">T</text>
+<text x="605" y="479" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#8e44ad" text-anchor="middle">M4 Equal Tee</text>
+<path d="M 605,429 L 605,337" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+<path d="M 605,429 L 605,337" fill="none" stroke="#8e44ad" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="581" y="305" width="48" height="32" rx="6" fill="#fee2e2" stroke="#d9383a" stroke-width="2"/>
+<text x="605" y="326" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#d9383a" text-anchor="middle">PLUG</text>
+<text x="605" y="275" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#d9383a" text-anchor="middle">3cm Stub + Plug / Stopcock</text>
+<text x="605" y="293" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11" font-weight="400" fill="#526575" text-anchor="middle">(Closed during play! NO 1-way valve)</text>
+<path d="M 621,445 L 725,445" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+<path d="M 621,445 L 725,445" fill="none" stroke="#8e44ad" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#06-V5-future-mprls-powerboost-and-pneumatics-arr)"/>
+<rect x="708" y="315" width="255" height="360" rx="14" fill="#f8fafc" stroke="#19354c" stroke-width="2.5"/>
+<text x="835" y="348" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" fill="#19354c" text-anchor="middle">M7 · Electronics Pod</text>
+<text x="835" y="368" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="400" fill="#526575" text-anchor="middle">(Smaller pod in USB mode!)</text>
+<rect x="726" y="405" width="218" height="56" rx="8" fill="#fee2e2" stroke="#d9383a" stroke-width="1.5"/>
+<text x="835" y="430" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#991b1b" text-anchor="middle">HX710B Port (or MPRLS)</text>
+<text x="835" y="450" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" fill="#526575" text-anchor="middle">2.5mm Stainless Nozzle</text>
+<rect x="726" y="474" width="218" height="60" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="1.5"/>
+<text x="835" y="500" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#19354c" text-anchor="middle">ESP32 (38-pin) + SW1/2</text>
+<text x="835" y="520" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="11.5" font-weight="400" fill="#526575" text-anchor="middle">+ Optional U3 Buffer</text>
+<rect x="726" y="548" width="218" height="50" rx="8" fill="#dcfce7" stroke="#2e9e5b" stroke-width="1.5"/>
+<text x="835" y="578" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#2e9e5b" text-anchor="middle">Optional J1 LED Header</text>
+<rect x="726" y="610" width="218" height="48" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="1.5"/>
+<text x="835" y="639" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#92400e" text-anchor="middle">USB Cord OR 4×AA Pack</text>
+<rect x="74" y="710" width="890" height="660" rx="12" fill="#f8fafc" stroke="#cfd8df" stroke-width="2"/>
+<text x="100" y="748" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#19354c" text-anchor="start">Step-by-Step Physical Ball &amp; Sealing Instructions</text>
+<text x="100" y="790" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">1. Seal the Bladder (M2 + M5): Slip the airtight bladder mouth onto a 3/32&quot; barbed collar/adaptor and lock tightly with a</text>
+<text x="100" y="809.88" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">zip-tie or silicone band so ZERO air leaks when squeezed hard.</text>
+<text x="100" y="843.76" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">2. Connect Tee &amp; HX710B (M3 + M4): Run 15–25 cm of 3/32&quot; ID silicone tubing into the Equal Tee. Connect the second</text>
+<text x="100" y="863.64" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">arm firmly onto the HX710B 2.5 mm metal nozzle (add a tiny zip-tie if loose).</text>
+<text x="100" y="897.52" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">3. Seal the Service Port: Push a 3 cm tubing stub onto the third tee arm with a solid barbed plug or closed Luer stopcock.</text>
+<text x="100" y="917.4" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">Adjust slight neutral puff of air while open, then seal airtight before pressing SW1 (Zero).</text>
+<text x="100" y="951.28" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">4. Leak Check in Serial Monitor: Squeeze the ball steadily and HOLD for 3 seconds. Effort % should stay flat without</text>
+<text x="100" y="971.16" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">dropping! If it drops rapidly, check the bladder zip-tie and HX710B nozzle seal.</text>
+<text x="100" y="1005.04" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">5. Outer Sleeve &amp; Pod: Wrap bladder inside soft outer grip ball M1. Keep ESP32 + HX710B safely outside the hand in M7</text>
+<text x="100" y="1024.92" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="400" fill="#19354c" text-anchor="start">pod.</text>
+<rect x="1015" y="136" width="940" height="1265" rx="14" fill="#ffffff" stroke="#cfd8df" stroke-width="2"/>
+<text x="1042" y="178" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18.5" font-weight="700" fill="#19354c" text-anchor="start">B. Future Upgrade Path (V5): MPRLS (I²C) + PowerBoost 1000C + LiPo</text>
+<text x="1042" y="204" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#526575" text-anchor="start">Keep HX710B (~₹150) first! Upgrade to MPRLS (~₹1,600+) + PowerBoost (~₹2,800) later ONLY if needed.</text>
+<rect x="1055" y="255" width="230" height="145" rx="12" fill="#cbd5e1" stroke="#475569" stroke-width="2"/>
+<text x="1170" y="315" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#19354c" text-anchor="middle">B1 · 3.7V 2500mAh LiPo</text>
+<text x="1170" y="342" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#d9383a" text-anchor="middle">Check JST Polarity!</text>
+<rect x="1365" y="255" width="270" height="145" rx="12" fill="#0055aa" stroke="#003377" stroke-width="2.5"/>
+<text x="1500" y="305" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff" text-anchor="middle">P1 · PowerBoost 1000C</text>
+<text x="1500" y="335" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#bfdbfe" text-anchor="middle">5V Boost + Load Charger</text>
+<text x="1500" y="365" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#fef08a" text-anchor="middle">5V + EN/SW3 + J_PWR</text>
+<path d="M 1285,325 L 1365,325" fill="none" stroke="#ffffff" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.82"/>
+<path d="M 1285,325 L 1365,325" fill="none" stroke="#d9383a" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#06-V5-future-mprls-powerboost-and-pneumatics-arr)"/>
+<rect x="1705" y="255" width="215" height="145" rx="12" fill="#0066cc" stroke="#004499" stroke-width="2.5"/>
+<text x="1812" y="300" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">U2 · MPRLS 0-25 PSI</text>
+<text x="1812" y="330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#bfdbfe" text-anchor="middle">I²C Addr: 0x18</text>
+<text x="1812" y="360" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12" font-weight="700" fill="#fef08a" text-anchor="middle">SDA→IO21 | SCL→IO22</text>
+<text x="1042" y="460" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="17" font-weight="700" fill="#19354c" text-anchor="start">HX710B (Current Lab Choice) vs MPRLS (Reference Upgrade)</text>
+<rect x="1042" y="475" width="885" height="48" rx="5" fill="#e6f2f1" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1056" y="502" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#19354c" text-anchor="start">Feature</text>
+<text x="1245" y="502" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#19354c" text-anchor="start">HX710B Module (V1/V2/V3)</text>
+<text x="1595" y="502" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#19354c" text-anchor="start">Adafruit MPRLS (V5 Upgrade)</text>
+<rect x="1042" y="527" width="885" height="48" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1056" y="554" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#19354c" text-anchor="start">Cost in India</text>
+<text x="1245" y="554" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#009688" text-anchor="start">~₹100 – ₹170 (Saved &gt;₹4,500!)</text>
+<text x="1595" y="554" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#526575" text-anchor="start">~₹1,600 – ₹2,500+ (imported)</text>
+<rect x="1042" y="579" width="885" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1056" y="606" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#19354c" text-anchor="start">Pressure Type</text>
+<text x="1245" y="606" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#19354c" text-anchor="start">0–40 kPa Gauge (~0 when relaxed)</text>
+<text x="1595" y="606" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#526575" text-anchor="start">0–25 PSI (~172 kPa) Absolute</text>
+<rect x="1042" y="631" width="885" height="48" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1056" y="658" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#19354c" text-anchor="start">Protocol / Pins</text>
+<text x="1245" y="658" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#19354c" text-anchor="start">2-Wire Clocked: OUT=IO32, SCK=IO33</text>
+<text x="1595" y="658" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#526575" text-anchor="start">I²C (0x18): SDA=IO21, SCL=IO22</text>
+<rect x="1042" y="683" width="885" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1056" y="710" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#19354c" text-anchor="start">Sample Rate</text>
+<text x="1245" y="710" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#19354c" text-anchor="start">40 SPS via 27 SCK clock pulses</text>
+<text x="1595" y="710" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#526575" text-anchor="start">Fast I²C polling (~40–80 SPS)</text>
+<rect x="1042" y="735" width="885" height="48" rx="5" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1056" y="762" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#19354c" text-anchor="start">Tubing Nozzle</text>
+<text x="1245" y="762" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#19354c" text-anchor="start">2.5 mm port (fits 3/32&quot; tube)</text>
+<text x="1595" y="762" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#526575" text-anchor="start">2.5 mm stainless port (identical!)</text>
+<rect x="1042" y="787" width="885" height="48" rx="5" fill="#ffffff" stroke="#e2e8f0" stroke-width="1"/>
+<text x="1056" y="814" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="400" fill="#19354c" text-anchor="start">Power Supply</text>
+<text x="1245" y="814" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#19354c" text-anchor="start">3.3V from ESP32 J2.01 (1.5 mA)</text>
+<text x="1595" y="814" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="400" fill="#526575" text-anchor="start">3.3V from ESP32 J2.01</text>
+<rect x="1042" y="885" width="885" height="485" rx="12" fill="#eff6ff" stroke="#2979ff" stroke-width="2"/>
+<text x="1070" y="926" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#19354c" text-anchor="start">Summary of All 5 Versions in Your ZIP Package</text>
+<text x="1070" y="972" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#19354c" text-anchor="start">• Version 1 (V1): Minimal USB + HX710B + NO Jewel — RUN THIS TOMORROW for Khan Sir!</text>
+<text x="1070" y="1006.59" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#19354c" text-anchor="start">• Version 2 (V2): Wired USB + HX710B + AHCT125N + 10 kΩ R2 + Jewel (C2 reserved until 30th).</text>
+<text x="1070" y="1041.18" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#19354c" text-anchor="start">• Version 3 (V3): Battery Portable (4×AA + 1N4007 Diode recommended vs 9V + 7805) + BLE Wireless.</text>
+<text x="1070" y="1075.77" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#19354c" text-anchor="start">• Version 4a/4b (V4): 100% Native Tinkercad Circuits Sims (4a = With Jewel, 4b = 3 LEDs No Jewel).</text>
+<text x="1070" y="1110.36" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#19354c" text-anchor="start">• Version 5 (V5): Future MPRLS (I²C 0x18) + PowerBoost 1000C + 2500 mAh LiPo architecture.</text>
+<text x="1070" y="1295" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" fill="#2e9e5b" text-anchor="start">Bonus: Includes upgraded interactive Web Serial / Web BLE game at game/rehab_game_neeraj.html and</text>
+<text x="1070" y="1315.01" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" fill="#2e9e5b" text-anchor="start">complete Viva Defense answers!</text>
+</svg>

@@ -809,17 +809,18 @@
     </div>
     <div class="dialog-body">
       <p style="font-size:0.86rem;color:var(--muted);margin-top:0;">
-        Connect your physical <strong>ESP32-DevKitC V4 (MPRLS)</strong> or <strong>Tinkercad/Arduino USB</strong> board via Chrome/Edge Web Serial (<code>115200</code> baud), or continue with interactive simulation.
+        Connect your physical <strong>ESP32 + HX710B (0–40 kPa)</strong>, <strong>ESP32 + MPRLS</strong>, or <strong>Tinkercad/Arduino</strong> via USB Web Serial (<code>115200</code> baud), connect wirelessly via <strong>BLE Battery Mode</strong>, or continue with simulated input.
       </p>
       <div id="serialStatusBox" style="padding:10px 12px;border-radius:10px;background:var(--surface-soft);border:1px solid var(--border);font-size:0.84rem;margin-bottom:14px;">
         Status: <strong id="serialStatusTxt">Using Simulated Keyboard / Mouse Input</strong>
       </div>
       <div style="display:flex;flex-direction:column;gap:8px;">
         <button type="button" id="connectSerialBtn" class="btn-primary" style="justify-content:center;padding:11px;">🔌 Connect via USB Web Serial (115200 baud)</button>
+        <button type="button" id="connectBleBtn" class="btn-secondary" style="justify-content:center;padding:11px;">📶 Connect Wirelessly via BLE (Battery V3 Mode)</button>
         <button type="button" id="disconnectSerialBtn" class="btn-ghost" style="justify-content:center;display:none;">Disconnect Hardware &amp; Return to Simulation</button>
       </div>
       <p style="font-size:0.78rem;color:var(--muted);margin-top:12px;margin-bottom:0;">
-        Accepts JSON telemetry frames (<code>{"type":"sample","delta_kpa":...}</code> from <code>stb_r1_esp32_firmware.ino</code>) and Tinkercad lines (<code>Live Effort: XX%</code>). Note: Web Serial requires Chrome/Edge on localhost/HTTPS/file context.
+        Accepts HX710B &amp; MPRLS JSON frames (<code>{"type":"sample","effort_pct":...,"delta_kpa":...}</code>) and Tinkercad lines (<code>Live Effort: XX%</code>). Web Serial &amp; Web Bluetooth require Chrome/Edge.
       </p>
     </div>
     <div class="dialog-foot">
@@ -992,11 +993,15 @@
       let prevSuccessCenter = 40;
 
       // Live Input & Event Detector (Onset + Peak + Release Evaluation!)
-      let inputMode = "simulated"; // "simulated" | "serial"
+      let inputMode = "simulated"; // "simulated" | "serial" | "ble"
       let serialPort = null;
       let serialReader = null;
       let serialConnected = false;
+      let bleDevice = null;
+      let bleConnected = false;
       let liveDeltaKpa = 0;
+      let liveSensorName = "Simulated";
+      const isHwConnected = () => serialConnected || bleConnected;
 
       let holdingSimulated = false;
       let currentEffort = 0; // 0..100%
@@ -1201,7 +1206,7 @@
         activeProfile.logs.push({
           day: activeProfile.day,
           date: new Date().toLocaleDateString(),
-          source: serialConnected ? "ESP32 Hardware" : "Simulated",
+          source: isHwConnected() ? `${liveSensorName} (${bleConnected ? "BLE" : "USB"})` : "Simulated",
           band: `${activeProfile.minEff}%–${activeProfile.maxEff}%`,
           reps: completedReps,
           valid: validAttempts,
@@ -1222,7 +1227,7 @@
       }
 
       // =========================================================================
-      // 5. Web Serial Connection (Compatible with STB-R1 ESP32 & Tinkercad Code)
+      // 5. Web Serial & Web Bluetooth (BLE) Connection (HX710B, MPRLS & Tinkercad)
       // =========================================================================
       async function connectWebSerial() {
         if (!("serial" in navigator)) {
@@ -1234,6 +1239,7 @@
           await serialPort.open({ baudRate: 115200 });
           serialConnected = true;
           inputMode = "serial";
+          liveSensorName = "USB Hardware";
           document.getElementById("serialStatusTxt").textContent = "Connected via USB Serial (115200 baud)";
           document.getElementById("disconnectSerialBtn").style.display = "inline-flex";
           refreshHUD();
@@ -1244,12 +1250,53 @@
         }
       }
 
-      async function disconnectWebSerial() {
+      async function connectWebBle() {
+        if (!("bluetooth" in navigator)) {
+          alert("Web Bluetooth API is not supported in this browser. Please open in Chrome or Edge.");
+          return;
+        }
+        const NUS_SERVICE = "6e400001-b5a3-f393-e0a9-e50e24dcca9e";
+        const NUS_TX      = "6e400003-b5a3-f393-e0a9-e50e24dcca9e";
+        try {
+          bleDevice = await navigator.bluetooth.requestDevice({
+            filters: [{ services: [NUS_SERVICE] }]
+          });
+          bleDevice.addEventListener("gattserverdisconnected", () => {
+            if (bleConnected) disconnectHardware();
+          });
+          const server = await bleDevice.gatt.connect();
+          const service = await server.getPrimaryService(NUS_SERVICE);
+          const txChar = await service.getCharacteristic(NUS_TX);
+          let bleBuf = "";
+          txChar.addEventListener("characteristicvaluechanged", e => {
+            bleBuf += new TextDecoder().decode(e.target.value);
+            const lines = bleBuf.split(/\r?\n/);
+            bleBuf = lines.pop();
+            for (const line of lines) handleSerialLine(line.trim());
+          });
+          await txChar.startNotifications();
+          bleConnected = true;
+          inputMode = "ble";
+          liveSensorName = "BLE HX710B";
+          document.getElementById("serialStatusTxt").textContent = `Connected via BLE (${bleDevice.name || "STB-R1"})`;
+          document.getElementById("disconnectSerialBtn").style.display = "inline-flex";
+          refreshHUD();
+          document.getElementById("sensorDialog").close();
+        } catch (err) {
+          document.getElementById("serialStatusTxt").textContent = "BLE connection cancelled or failed: " + err.message;
+        }
+      }
+
+      async function disconnectHardware() {
         serialConnected = false;
+        bleConnected = false;
         inputMode = "simulated";
+        liveSensorName = "Simulated";
         try { if (serialReader) await serialReader.cancel(); } catch (_) {}
         try { if (serialPort) await serialPort.close(); } catch (_) {}
+        try { if (bleDevice && bleDevice.gatt && bleDevice.gatt.connected) bleDevice.gatt.disconnect(); } catch (_) {}
         serialPort = null;
+        bleDevice = null;
         document.getElementById("serialStatusTxt").textContent = "Using Simulated Keyboard / Mouse Input";
         document.getElementById("disconnectSerialBtn").style.display = "none";
         refreshHUD();
@@ -1270,21 +1317,26 @@
             for (const line of lines) handleSerialLine(line.trim());
           }
         } catch (_) {
-          if (serialConnected) disconnectWebSerial();
+          if (serialConnected) disconnectHardware();
         }
       }
 
       function handleSerialLine(line) {
         if (!line) return;
-        // 1. Parse JSON frames from stb_r1_esp32_firmware.ino
+        // 1. Parse JSON frames from V1/V2/V3 (HX710B) or V5 (MPRLS)
         if (line.startsWith("{")) {
           try {
             const msg = JSON.parse(line);
-            if (msg.type === "sample" && typeof msg.delta_kpa === "number") {
-              liveDeltaKpa = msg.delta_kpa;
-              // Map 0..10 kPa delta smoothly to 0..100% effort for gameplay
-              const eff = Math.max(0, Math.min(100, (msg.delta_kpa / 10.0) * 100));
+            if (msg.sensor) liveSensorName = String(msg.sensor);
+            if (msg.type === "sample") {
+              if (typeof msg.delta_kpa === "number") liveDeltaKpa = msg.delta_kpa;
+              const eff = (typeof msg.effort_pct === "number")
+                ? Math.max(0, Math.min(100, msg.effort_pct))
+                : Math.max(0, Math.min(100, ((msg.delta_kpa || 0) / 10.0) * 100));
               processHardwareEffort(eff);
+            } else if (msg.type === "control_event" && msg.event === "zero_accepted") {
+              currentEffort = 0;
+              squeezeActive = false;
             }
           } catch (_) {}
           return;
@@ -1292,6 +1344,7 @@
         // 2. Parse Tinkercad simulation lines ("Live Effort: 54% | ...")
         const m = line.match(/Live Effort:\s*(\d+)%/i);
         if (m) {
+          liveSensorName = "Tinkercad Uno Sim";
           processHardwareEffort(Number(m[1]));
         }
       }
@@ -1325,8 +1378,8 @@
         document.getElementById("uiPatientName").textContent = activeProfile.name;
         document.getElementById("uiDayBadge").textContent = "Day " + activeProfile.day;
         const srcBadge = document.getElementById("uiSourceBadge");
-        srcBadge.textContent = serialConnected ? "Live ESP32 Hardware" : "Simulated Input";
-        srcBadge.className = "pill " + (serialConnected ? "hw" : "sim");
+        srcBadge.textContent = isHwConnected() ? `Live ${liveSensorName}` : "Simulated Input";
+        srcBadge.className = "pill " + (isHwConnected() ? "hw" : "sim");
 
         document.getElementById("uiCleared").textContent = dayCleared;
         document.getElementById("uiGoalReps").textContent = activeProfile.goalReps;
@@ -1349,7 +1402,9 @@
         bandEl.style.left = L + "%";
         bandEl.style.width = (U - L) + "%";
 
-        document.getElementById("devSource").textContent = serialConnected ? "USB Serial (115200)" : "Simulated";
+        document.getElementById("devSource").textContent = bleConnected
+          ? `BLE Wireless (${liveSensorName})`
+          : (serialConnected ? `USB Serial (${liveSensorName})` : "Simulated");
         document.getElementById("devBand").textContent = `${L}% – ${U}% (ctr ${targetCenter}%)`;
         document.getElementById("devMargin").textContent = `±${nearMargin}%`;
         document.getElementById("devLimits").textContent = `${activeProfile.minEff}% – ${activeProfile.maxEff}%`;
@@ -1538,7 +1593,8 @@
       document.getElementById("btnSwitchPatient").onclick = () => openPatientSelector();
       document.getElementById("btnSensor").onclick = () => document.getElementById("sensorDialog").showModal();
       document.getElementById("connectSerialBtn").onclick = connectWebSerial;
-      document.getElementById("disconnectSerialBtn").onclick = disconnectWebSerial;
+      document.getElementById("connectBleBtn").onclick = connectWebBle;
+      document.getElementById("disconnectSerialBtn").onclick = disconnectHardware;
 
       document.getElementById("btnReport").onclick = () => {
         if (activeProfile) openReportDialog(activeProfile, false);
@@ -1619,7 +1675,7 @@
       const anyDialogOpen = () => Boolean(document.querySelector("dialog[open]"));
 
       const beginSimHold = () => {
-        if (anyDialogOpen() || sessionDone || flightPhase !== "idle" || serialConnected) return;
+        if (anyDialogOpen() || sessionDone || flightPhase !== "idle" || isHwConnected()) return;
         holdingSimulated = true;
         if (!squeezeActive) {
           squeezeActive = true;
@@ -1875,10 +1931,10 @@
         syncCanvasDpr();
 
         // 1. Update simulated squeeze effort ramp if holding Space/Button
-        if (holdingSimulated && !serialConnected) {
+        if (holdingSimulated && !isHwConnected()) {
           currentEffort = Math.min(100, currentEffort + 1.15);
           if (currentEffort > peakEffort) peakEffort = currentEffort;
-        } else if (!holdingSimulated && !serialConnected && flightPhase === "idle") {
+        } else if (!holdingSimulated && !isHwConnected() && flightPhase === "idle") {
           currentEffort = Math.max(0, currentEffort - 5);
         }
 
@@ -1887,8 +1943,8 @@
         document.getElementById("uiEffortFill").style.width = shownEff + "%";
         document.getElementById("uiEffortPct").textContent = shownEff + "%";
         document.getElementById("effortProgress").setAttribute("aria-valuenow", String(shownEff));
-        document.getElementById("devKpa").textContent = serialConnected
-          ? `${liveDeltaKpa.toFixed(2)} kPa (live)`
+        document.getElementById("devKpa").textContent = isHwConnected()
+          ? `${liveDeltaKpa.toFixed(2)} kPa (${liveSensorName})`
           : `${(currentEffort * 0.1).toFixed(2)} kPa (sim)`;
 
         const ballBtnEl = document.getElementById("virtualBallBtn");
