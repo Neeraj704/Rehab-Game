@@ -27,9 +27,9 @@ Start with [`START_HERE_VERSIONS_GUIDE.md`](START_HERE_VERSIONS_GUIDE.md) to pic
 
 ---
 
-## Playing the Enhanced Rehabilitation Game (`game/rehab_game_neeraj.html`)
+## Playing the 3D Rehabilitation Arcade (`game/index.html`)
 
-1. Open **`game/rehab_game_neeraj.html`** in **Google Chrome** or **Microsoft Edge**.
+1. Open **`game/index.html`** in **Google Chrome** or **Microsoft Edge**.
 2. Register or select a patient profile.
 3. Click **`🔌 Sensor`** at top right:
    - Choose **Connect via USB Web Serial (`115200 baud`)** when running **V1**, **V2**, **V4a**, **V4b**, or **V5**.

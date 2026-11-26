@@ -8,7 +8,7 @@ A soft, handheld therapy ball turns prescribed grip exercises into a game. The p
 
 Open the [master SVG](diagrams/svg/00-master.svg), [visual gallery](diagrams/index.html), or [13-page diagram PDF](diagrams/build-atlas.pdf). The [complete build guide](docs/build/README.md) covers all items, exact pin wiring, ball/bladder construction, lights, USB/battery power, assembly, bring-up, calibration and game integration. Component pictures are saved locally and embedded inside the SVGs for offline viewing. The [diagram catalog](diagrams/README.md) lists every sheet and regeneration commands.
 
-For lab assembly, Tinkercad simulations, all 5 hardware/software build versions (`V1`–`V5` covering HX710B, No-Jewel USB, `4×AA` vs `9V` battery, and viva prep), open the [Versions Quick-Start Guide](tinkercad/START_HERE_VERSIONS_GUIDE.md), [Tinkercad & breadboard package](tinkercad/README.md), [visual gallery](tinkercad/index.html), or play the interactive rehabilitation game at [`game/rehab_game_neeraj.html`](game/rehab_game_neeraj.html). Procurement verification files live in `procurement/`.
+For lab assembly, Tinkercad simulations, all 5 hardware/software build versions (`V1`–`V5` covering HX710B, No-Jewel USB, `4×AA` vs `9V` battery, and viva prep), open the [Versions Quick-Start Guide](tinkercad/START_HERE_VERSIONS_GUIDE.md), [Tinkercad & breadboard package](tinkercad/README.md), [visual gallery](tinkercad/index.html), or play the interactive 3D rehabilitation arcade at [`game/index.html`](game/index.html). Procurement verification files live in `procurement/`.
 
 ## Start here
 

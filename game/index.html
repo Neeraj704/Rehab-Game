@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark light">
+  <title>STB-R1 · 3D Neuro-Grip Rehabilitation Arcade</title>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/hud.css">
+  <link rel="stylesheet" href="css/modals.css">
+</head>
+<body>
+  <!-- Fullscreen 3D WebGL Canvas Mount -->
+  <div id="glRoot" aria-label="Interactive 3D rehabilitation arena"></div>
+
+  <!-- Floating Transparent HUD -->
+  <div class="hud-layer">
+    <header class="hud-top">
+      <div class="glass-pill hud-brand">
+        <div class="brand-orb" aria-hidden="true">3D</div>
+        <div class="brand-text">
+          <strong id="hudGameTitle">Sky-Ring Canyon</strong>
+          <span id="hudPatientLine">Patient: Guest · Day 1</span>
+        </div>
+      </div>
+
+      <div class="glass-pill hud-stats" aria-label="Session telemetry">
+        <div class="stat-cell">
+          <span class="lbl">Cleared</span>
+          <span class="val val-emerald"><span id="hudCleared">0</span> / <span id="hudGoal">10</span></span>
+        </div>
+        <div class="stat-cell">
+          <span class="lbl">Score</span>
+          <span class="val val-cyan" id="hudScore">0</span>
+        </div>
+        <div class="stat-cell">
+          <span class="lbl">Credits</span>
+          <span class="val val-amber" id="hudCredits">0</span>
+        </div>
+        <div class="stat-cell">
+          <span class="lbl">Precision</span>
+          <span class="val" id="hudPrec">--</span>
+        </div>
+        <div class="stat-cell">
+          <span class="lbl">Total Reps</span>
+          <span class="val" id="hudReps">0</span>
+        </div>
+      </div>
+
+      <div class="hud-actions">
+        <button type="button" class="hud-btn accent" id="btnArcadeHub">Games (4)</button>
+        <button type="button" class="hud-btn" id="btnHangar">Hangar &amp; Items</button>
+        <button type="button" class="hud-btn" id="btnSensor">Sensor: Sim</button>
+        <button type="button" class="hud-btn" id="btnReport">Report</button>
+        <button type="button" class="hud-btn" id="btnProfiles">Patient</button>
+        <button type="button" class="hud-btn" id="btnEng" aria-pressed="false">Eng</button>
+        <button type="button" class="hud-btn" id="btnAudio" aria-label="Toggle Sound">SFX On</button>
+        <button type="button" class="hud-btn" id="btnFullscreen" aria-label="Toggle Fullscreen">Fullscreen</button>
+      </div>
+    </header>
+
+    <!-- Dynamic Floating Callout Banner -->
+    <div class="hud-callout-wrap" aria-live="polite">
+      <div class="callout-banner" id="hudCallout">Target Locked</div>
+    </div>
+
+    <footer class="hud-bottom">
+      <!-- Precision Graded Target Meter -->
+      <section class="glass-pill effort-dock interactive" aria-label="Graded squeeze target meter">
+        <div class="effort-head">
+          <span class="zone-status">
+            <span class="status-dot" id="zoneDot"></span>
+            <span id="zoneText">Relaxed — Hold Space or Squeeze Ball</span>
+          </span>
+          <span class="pct-readout" id="hudPct">0%</span>
+        </div>
+        <div class="band-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="effortBar">
+          <div class="zone-near" id="zoneNear"></div>
+          <div class="zone-green" id="zoneGreen"></div>
+          <div class="band-fill" id="effortFill"></div>
+          <div class="band-peak" id="effortPeak"></div>
+          <div class="band-needle" id="effortNeedle"></div>
+        </div>
+        <div class="band-legend">
+          <span id="legendMin">Too Light (Miss)</span>
+          <span id="legendBand" style="color: var(--emerald); font-weight: 700;">Green Zone: 40–60%</span>
+          <span id="legendMax">Overshoot (Miss)</span>
+        </div>
+      </section>
+
+      <!-- Instant Bottom Game Switcher -->
+      <nav class="glass-pill arcade-strip interactive" aria-label="Quick game switcher">
+        <button type="button" class="mode-chip active" data-game="skyRing">Sky-Ring</button>
+        <button type="button" class="mode-chip" data-game="reactor">Reactor Core</button>
+        <button type="button" class="mode-chip" data-game="orbit">Orbit Sling</button>
+        <button type="button" class="mode-chip" data-game="aqua">Abyss Dive</button>
+      </nav>
+
+      <!-- Interactive 3D Tactile Squeeze Pad -->
+      <div class="squeeze-pad-wrap interactive">
+        <button type="button" class="squeeze-orb-btn" id="squeezePadBtn" aria-label="Hold to squeeze simulated therapy ball">
+          <span>HOLD</span>
+          <strong id="padPct">0%</strong>
+        </button>
+        <span class="squeeze-hint">Space / Hold · Release inside Green</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Engineering / Clinician Hidden Telemetry Drawer -->
+  <aside class="glass-pill eng-drawer" id="engDrawer" aria-label="Engineering telemetry">
+    <h2>Engineering Telemetry</h2>
+    <div class="eng-row"><span>Input Stream</span><strong id="engSource">Simulated</strong></div>
+    <div class="eng-row"><span>Delta Pressure</span><strong id="engKpa">0.00 kPa</strong></div>
+    <div class="eng-row"><span>Active Bounds</span><strong id="engBounds">40–60%</strong></div>
+    <div class="eng-row"><span>Clinician Cap</span><strong id="engClinCap">15–88%</strong></div>
+    <div class="eng-row"><span>Under / Over</span><strong id="engMisses">0 / 0</strong></div>
+    <div class="eng-row"><span>Calibration</span><strong>Force N: uncalibrated</strong></div>
+    <div style="margin-top: 10px; display: flex; gap: 8px;">
+      <button type="button" class="btn" id="btnZeroSim" style="flex:1; padding:7px 10px; font-size:0.76rem;">Zero Baseline</button>
+      <button type="button" class="btn btn-primary" id="btnNewGate" style="flex:1; padding:7px 10px; font-size:0.76rem;">Next Target</button>
+    </div>
+  </aside>
+
+  <!-- MODAL 1: 4-Game 3D Arcade Selector -->
+  <dialog id="arcadeDialog" class="wide" closedby="any" aria-labelledby="arcadeTitle">
+    <div class="dlg-head">
+      <h1 id="arcadeTitle">Select 3D Therapy World</h1>
+      <form method="dialog"><button type="submit" class="btn btn-icon" value="close" aria-label="Close">✕</button></form>
+    </div>
+    <div class="dlg-body">
+      <p style="margin-top:0; font-size:0.86rem; color:var(--muted);">
+        All four 3D worlds train <strong>graded pneumatic squeeze precision</strong> — both under-squeezing and over-squeezing fail the obstacle. Your patient score, streak, and credits carry across games!
+      </p>
+      <div class="card-grid" id="arcadeCards"></div>
+    </div>
+    <div class="dlg-foot">
+      <form method="dialog"><button type="submit" class="btn">Resume</button></form>
+    </div>
+  </dialog>
+
+  <!-- MODAL 2: Hangar, Skins, Environments & Items -->
+  <dialog id="hangarDialog" class="wide" closedby="any" aria-labelledby="hangarTitle">
+    <div class="dlg-head">
+      <h1 id="hangarTitle">3D Hangar &amp; Armory — Spend Credits (<span id="hangarCreditsLbl">0</span>)</h1>
+      <form method="dialog"><button type="submit" class="btn btn-icon" value="close" aria-label="Close">✕</button></form>
+    </div>
+    <div class="dlg-body" id="hangarBody"></div>
+    <div class="dlg-foot">
+      <form method="dialog"><button type="submit" class="btn btn-primary">Apply &amp; Fly</button></form>
+    </div>
+  </dialog>
+
+  <!-- MODAL 3: Hardware Sensor Pairing (HX710B USB / BLE V3 / MPRLS / Tinkercad) -->
+  <dialog id="sensorDialog" closedby="any" aria-labelledby="sensorTitle">
+    <div class="dlg-head">
+      <h1 id="sensorTitle">Connect Smart Therapy Ball</h1>
+      <form method="dialog"><button type="submit" class="btn btn-icon" value="close" aria-label="Close">✕</button></form>
+    </div>
+    <div class="dlg-body">
+      <p style="margin-top:0; font-size:0.85rem; color:var(--muted);">
+        Connect your <strong>ESP32 + HX710B</strong> (V1/V2 USB), <strong>Battery BLE Mode</strong> (V3), <strong>MPRLS</strong> (V5), or <strong>Tinkercad Uno</strong> via Chrome/Edge.
+      </p>
+      <div style="padding:10px 12px; border-radius:10px; background:rgba(15,23,42,0.9); border:1px solid rgba(148,163,184,0.2); margin-bottom:14px; font-size:0.84rem;">
+        Status: <strong id="sensorStatusMsg" style="color:var(--cyan);">Using Simulated Ball Controller</strong>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:9px;">
+        <button type="button" class="btn btn-primary" id="connectUsbBtn">Connect via USB Web Serial (115200 baud)</button>
+        <button type="button" class="btn btn-success" id="connectBleBtn">Connect Wirelessly via BLE (Battery V3)</button>
+        <button type="button" class="btn" id="disconnectHwBtn" style="display:none;">Disconnect Hardware &amp; Use Simulation</button>
+      </div>
+      <p style="font-size:0.76rem; color:var(--dim); margin-bottom:0; margin-top:12px;">
+        Compatible with V1/V2/V3/V5 JSON frames (<code>effort_pct</code>, <code>delta_kpa</code>) and V4 Tinkercad lines (<code>Live Effort: XX%</code>).
+      </p>
+    </div>
+    <div class="dlg-foot">
+      <form method="dialog"><button type="submit" class="btn">Done</button></form>
+    </div>
+  </dialog>
+
+  <!-- MODAL 4: Patient Selector & Clinician Onboarding -->
+  <dialog id="patientDialog" closedby="any" aria-labelledby="patientTitle">
+    <div class="dlg-head">
+      <h1 id="patientTitle">Patient Profiles &amp; Clinician Setup</h1>
+      <form method="dialog"><button type="submit" class="btn btn-icon" value="close" aria-label="Close">✕</button></form>
+    </div>
+    <div class="dlg-body">
+      <div id="profilesListWrap"></div>
+      <hr style="border:none; border-top:1px solid rgba(148,163,184,0.16); margin:16px 0;">
+      <form id="patientForm" novalidate>
+        <div class="field-row">
+          <div class="field">
+            <label for="inName">Patient Name</label>
+            <input type="text" id="inName" required placeholder="e.g. Aarav Verma" autofocus>
+          </div>
+          <div class="field">
+            <label for="inHand">Target Hand</label>
+            <select id="inHand">
+              <option value="Right">Right Hand</option>
+              <option value="Left">Left Hand</option>
+            </select>
+          </div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="inMinEff">Clinician Min Effort %</label>
+            <input type="number" id="inMinEff" value="20" min="10" max="55" required>
+          </div>
+          <div class="field">
+            <label for="inMaxEff">Clinician Max Effort %</label>
+            <input type="number" id="inMaxEff" value="85" min="40" max="95" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="inGoalReps">Session Clear Goal (Reps)</label>
+          <input type="number" id="inGoalReps" value="10" min="5" max="25" required>
+        </div>
+        <div class="err-note" id="formErrMsg">Please check patient name and ensure Max Effort is at least 15% above Min Effort.</div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Create &amp; Start Session</button>
+      </form>
+    </div>
+    <div class="dlg-foot">
+      <form method="dialog"><button type="submit" class="btn">Close</button></form>
+    </div>
+  </dialog>
+
+  <!-- MODAL 5: Clinical Progress Report -->
+  <dialog id="reportDialog" class="wide" closedby="any" aria-labelledby="reportTitle">
+    <div class="dlg-head">
+      <h1 id="reportTitle">Rehabilitation Progress Report</h1>
+      <form method="dialog" class="no-print"><button type="submit" class="btn btn-icon" value="close" aria-label="Close">✕</button></form>
+    </div>
+    <div class="dlg-body">
+      <div id="repHeader" style="font-size:0.86rem; color:var(--muted);"></div>
+      <div class="kpi-grid" id="repKpis"></div>
+      <div style="background:rgba(15,23,42,0.8); border:1px solid rgba(148,163,184,0.2); border-radius:12px; padding:12px;">
+        <div style="font-size:0.78rem; font-weight:700; color:var(--cyan); margin-bottom:6px;">Accuracy &amp; Precision Trend</div>
+        <svg id="repTrendSvg" viewBox="0 0 760 130" style="width:100%; height:auto; display:block;" role="img" aria-label="Session precision chart"></svg>
+      </div>
+      <div tabindex="0" role="region" aria-labelledby="repTableCap" class="table-wrapper">
+        <table class="rep-table">
+          <caption id="repTableCap" class="sr-only">Recorded rehabilitation sessions</caption>
+          <thead>
+            <tr>
+              <th>Session</th>
+              <th>World</th>
+              <th>Sensor</th>
+              <th>Reps / Clears</th>
+              <th>Accuracy</th>
+              <th>Precision</th>
+              <th>Band %</th>
+            </tr>
+          </thead>
+          <tbody id="repTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="dlg-foot no-print">
+      <button type="button" class="btn btn-primary" id="btnPrintReport">Print / Save PDF</button>
+      <form method="dialog"><button type="submit" class="btn">Close</button></form>
+    </div>
+  </dialog>
+
+  <!-- Three.js Offline Engine + Clean Modular Architecture -->
+  <script src="vendor/three.min.js" defer></script>
+  <script src="js/core/state.js" defer></script>
+  <script src="js/core/audio.js" defer></script>
+  <script src="js/core/input.js" defer></script>
+  <script src="js/core/engine3d.js" defer></script>
+  <script src="js/games/skyRingDash.js" defer></script>
+  <script src="js/games/reactorCore.js" defer></script>
+  <script src="js/games/orbitSling.js" defer></script>
+  <script src="js/games/aquaDepths.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

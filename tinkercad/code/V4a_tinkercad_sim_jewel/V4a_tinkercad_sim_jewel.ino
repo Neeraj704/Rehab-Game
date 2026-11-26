@@ -10,7 +10,7 @@
  *   - Capacitors: 100 nF (C1) + 1000 uF (C2 reserved slot) across 5V & GND
  *
  * Paste directly into Tinkercad -> Code -> Text -> Click "Start Simulation"!
- * Also compatible with game/rehab_game_neeraj.html ("Live Effort: XX%" serial format).
+ * Also compatible with game/index.html ("Live Effort: XX%" serial format).
  * ============================================================================
  */
 

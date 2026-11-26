@@ -386,7 +386,7 @@ def build_v1_minimal_usb():
     c.wire([hx_pins['SCK'], (hx_pins['SCK'][0], 565), (974, 565), (974, 210), (hole('a', esp_j2['33'])[0], 210), hole('a', esp_j2['33'])], TEAL, sw=4.5)
 
     c.pill(1205, 588, '4 Wires Total: VCC→3V3  |  GND→GND  |  OUT→IO32  |  SCK→IO33', bg='#eff6ff', fg=BLUE, border=BLUE, size=12.5)
-    c.pill(1720, 505, 'Laptop Game (game/rehab_game_neeraj.html)', bg='#ecfdf5', fg='#166534', border=GREEN, size=13)
+    c.pill(1720, 505, '3D Rehab Arcade (game/index.html)', bg='#ecfdf5', fg='#166534', border=GREEN, size=13)
     c.para(1505, 540, 'Plays full Green/Yellow/Red gap game, Web Audio cues, and clinical progress tracking directly from USB Serial!', 410, size=13.5, color=MUTED)
 
     # Bottom Section: 3 Panels
@@ -749,7 +749,7 @@ def build_v3_battery():
     steps = [
         '1. Check HAS_NEOPIXEL_JEWEL at Line 31: Leave it = 1 if your 7-LED Jewel + AHCT125N are wired; change it to 0 if running Battery Mode WITHOUT the Jewel (onboard GPIO2 LED blinks Pass/Ready/Fault patterns automatically).',
         '2. Power Up Cleanly: Verify battery polarity (+ Red, - Black) with a multimeter first. Close SW3, verify 5V_SYS reads ~4.8V–5.3V BEFORE plugging ESP32, then insert J_PWR jumper.',
-        '3. Connect Wirelessly to the Game (Optional): Open game/rehab_game_neeraj.html in Chrome/Edge → click "Sensor Connection" → "Connect Wirelessly via BLE" → pick "STB-R1 TherapyBall". Pressure streams live at 40 Hz with zero USB cord!',
+        '3. Connect Wirelessly to the Game (Optional): Open game/index.html in Chrome/Edge → click "Sensor" → "Connect Wirelessly via BLE" → pick "STB-R1 TherapyBall". Pressure streams live at 40 Hz with zero USB cord!',
         '4. Completely Laptop-Free Standalone Mode: Even with no phone/laptop connected, the HX710B + ESP32 runs the state machine standalone on battery and flashes Green / Yellow / Red on the Jewel (or GPIO2 LED). Press SW2 long (>0.8s) to cycle Easy/Medium/Firm gap!',
     ]
     sy = 1068
@@ -1158,7 +1158,7 @@ def build_v5_pneumatics():
     vy = 972
     for v in vs:
         vy = c.para(1070, vy, v, 830, size=14.5, color=INK, leading=1.42) + 14
-    c.para(1070, 1295, 'Bonus: Includes upgraded interactive Web Serial / Web BLE game at game/rehab_game_neeraj.html and complete Viva Defense answers!', 830, size=14.5, color=GREEN, bold=True)
+    c.para(1070, 1295, 'Bonus: Includes full 4-world 3D WebGL Rehabilitation Arcade at game/index.html and complete Viva Defense answers!', 830, size=14.5, color=GREEN, bold=True)
 
     return c.save()
 

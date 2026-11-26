@@ -527,8 +527,8 @@
 <path d="M 1234,451 L 1234,565 L 974,565 L 974,210 L 407,210 L 407,369" fill="none" stroke="#009688" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="1002.4546875" y="576.75" width="405.090625" height="22.5" rx="6" fill="#eff6ff" stroke="#2979ff" stroke-width="1.5"/>
 <text x="1205" y="592.5" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="12.5" font-weight="700" fill="#2979ff" text-anchor="middle">4 Wires Total: VCC→3V3  |  GND→GND  |  OUT→IO32  |  SCK→IO33</text>
-<rect x="1554.163671875" y="493.5" width="331.67265625" height="23" rx="6" fill="#ecfdf5" stroke="#2e9e5b" stroke-width="1.5"/>
-<text x="1720" y="509.68" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">Laptop Game (game/rehab_game_neeraj.html)</text>
+<rect x="1589.486328125" y="493.5" width="261.02734375" height="23" rx="6" fill="#ecfdf5" stroke="#2e9e5b" stroke-width="1.5"/>
+<text x="1720" y="509.68" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">3D Rehab Arcade (game/index.html)</text>
 <text x="1505" y="540" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#526575" text-anchor="start">Plays full Green/Yellow/Red gap game, Web Audio cues,</text>
 <text x="1505" y="558.63" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="13.5" font-weight="400" fill="#526575" text-anchor="start">and clinical progress tracking directly from USB Serial!</text>
 <rect x="45" y="724" width="630" height="680" rx="14" fill="#ffffff" stroke="#cfd8df" stroke-width="2"/>

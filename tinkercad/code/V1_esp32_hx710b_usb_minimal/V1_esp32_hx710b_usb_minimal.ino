@@ -8,7 +8,7 @@
  *   - You do NOT have the 7-LED NeoPixel Jewel in hand yet!
  *
  * Feedback during play:
- *   - Primary: Laptop Browser Game (game/rehab_game_neeraj.html via Web Serial at 115200 baud)
+ *   - Primary: Laptop 3D WebGL Game (game/index.html via Web Serial at 115200 baud)
  *     shows the live character height, gap obstacle, Green/Yellow/Red feedback & sound.
  *   - Onboard Indicator (GPIO2 blue LED): solid dim/slow pulse = Ready,
  *     rapid blink = Active squeeze / Near band, double flash = Passed target!

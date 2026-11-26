@@ -32,9 +32,9 @@ Because hardware parts arrived at different times (HX710B replacing MPRLS, RGB J
    - **Golden Rule:** NEVER plug Battery `J_PWR` and Laptop USB at the same time! Unplug `J_PWR` before plugging USB.
 
 3. **"Remove RGB Jewel abhi ke liye nhi hai" / "If I keep circuit wired and don't connect Jewel, will it run?"**
-   - **If you want the cleanest build for tomorrow:** Use **Version 1 (`V1`)** — zero Jewel, zero AHCT125N, just 4 wires from HX710B to ESP32 + Laptop USB + `game/rehab_game_neeraj.html`!
+   - **If you want the cleanest build for tomorrow:** Use **Version 1 (`V1`)** — zero Jewel, zero AHCT125N, just 4 wires from HX710B to ESP32 + Laptop USB + `game/index.html`!
    - **If you already wired Version 2 (`V2`) with U3/J1:** Yes, leaving `J1` (Jewel) unplugged still lets HX710B + ESP32 + Laptop Game run 100% cleanly! Just make sure `R2 = 10 kΩ` is in place on `U3 Pin 2` and unused AHCT125N `/OE` pins are tied to `5V_SYS`.
 
 4. **"Sir ko working kal dikhana hai + code samajhna hai"**
    - Open [`KHAN_SIR_VIVA_AND_PRESENTATION_GUIDE.md`](KHAN_SIR_VIVA_AND_PRESENTATION_GUIDE.md) — it explains **every single component** and **every key block of code** in plain viva-ready answers!
-   - Open [`../game/rehab_game_neeraj.html`](../game/rehab_game_neeraj.html) in **Google Chrome / Edge**, click **Sensor → Connect via USB Web Serial (`115200`)** (for V1/V2) or **Connect Wirelessly via BLE** (for V3 Battery Mode), and squeeze your pneumatic ball live!
+   - Open [`../game/index.html`](../game/index.html) in **Google Chrome / Edge**, click **Sensor → Connect via USB Web Serial (`115200`)** (for V1/V2) or **Connect Wirelessly via BLE** (for V3 Battery Mode), and squeeze your pneumatic ball live!

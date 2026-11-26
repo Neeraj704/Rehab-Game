@@ -114,6 +114,6 @@
 <text x="1070" y="1041.18" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#19354c" text-anchor="start">• Version 3 (V3): Battery Portable (4×AA + 1N4007 Diode recommended vs 9V + 7805) + BLE Wireless.</text>
 <text x="1070" y="1075.77" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#19354c" text-anchor="start">• Version 4a/4b (V4): 100% Native Tinkercad Circuits Sims (4a = With Jewel, 4b = 3 LEDs No Jewel).</text>
 <text x="1070" y="1110.36" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="400" fill="#19354c" text-anchor="start">• Version 5 (V5): Future MPRLS (I²C 0x18) + PowerBoost 1000C + 2500 mAh LiPo architecture.</text>
-<text x="1070" y="1295" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" fill="#2e9e5b" text-anchor="start">Bonus: Includes upgraded interactive Web Serial / Web BLE game at game/rehab_game_neeraj.html and</text>
-<text x="1070" y="1315.01" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" fill="#2e9e5b" text-anchor="start">complete Viva Defense answers!</text>
+<text x="1070" y="1295" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" fill="#2e9e5b" text-anchor="start">Bonus: Includes full 4-world 3D WebGL Rehabilitation Arcade at game/index.html and complete Viva Defense</text>
+<text x="1070" y="1315.01" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14.5" font-weight="700" fill="#2e9e5b" text-anchor="start">answers!</text>
 </svg>
