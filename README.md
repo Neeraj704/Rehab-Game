@@ -8,6 +8,8 @@ A soft, handheld therapy ball turns prescribed grip exercises into a game. The p
 
 Open the [master SVG](diagrams/svg/00-master.svg), [visual gallery](diagrams/index.html), or [13-page diagram PDF](diagrams/build-atlas.pdf). The [complete build guide](docs/build/README.md) covers all items, exact pin wiring, ball/bladder construction, lights, USB/battery power, assembly, bring-up, calibration and game integration. Component pictures are saved locally and embedded inside the SVGs for offline viewing. The [diagram catalog](diagrams/README.md) lists every sheet and regeneration commands.
 
+For lab assembly, Tinkercad simulation, and viva prep (with `10 kΩ` `R2` and reserved space for `1000 µF` `C2`), open the [Tinkercad & breadboard package](tinkercad/README.md) or [Tinkercad visual gallery](tinkercad/index.html). Procurement verification files live in `procurement/`.
+
 ## Start here
 
 | File | Purpose |
