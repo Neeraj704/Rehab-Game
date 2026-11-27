@@ -29,6 +29,10 @@
 #include <Arduino.h>
 #include <Adafruit_NeoPixel.h>
 
+#if !defined(ESP32)
+#error "Wrong Board selected in Arduino IDE! Go to Tools -> Board -> ESP32 Dev Module."
+#endif
+
 // -------------------- Hardware Pins --------------------
 constexpr int PIN_HX_OUT    = 32; // J2.07
 constexpr int PIN_HX_SCK    = 33; // J2.08
@@ -198,9 +202,23 @@ void runInteractiveSpanCalibration() {
   }
   if (maxDelta > 150000L) {
     fullScaleCounts = maxDelta;
-    Serial.printf("{\"type\":\"status\",\"status\":\"calibrated\",\"full_scale_counts\":%ld}\n", (long)fullScaleCounts);
+    Serial.print("{\"type\":\"status\",\"status\":\"calibrated\",\"full_scale_counts\":");
+    Serial.print((long)fullScaleCounts);
+    Serial.println("}");
   }
   showReadyPattern();
+}
+
+void printZeroAccepted(long baseCnt) {
+  Serial.print("{\"type\":\"control_event\",\"event\":\"zero_accepted\",\"baseline_counts\":");
+  Serial.print(baseCnt);
+  Serial.println("}");
+}
+
+void printTargetChanged(unsigned long tid) {
+  Serial.print("{\"type\":\"control_event\",\"event\":\"target_changed\",\"target_id\":");
+  Serial.print(tid);
+  Serial.println("}");
 }
 
 void setup() {
@@ -230,10 +248,11 @@ void setup() {
   sensorOk = true;
   state = STATE_READY;
   showReadyPattern();
-  Serial.printf(
-    "{\"type\":\"hello\",\"version\":\"V2_USB_JEWEL\",\"sensor\":\"HX710B_40HZ\",\"jewel\":true,\"baseline_counts\":%ld,\"target_id\":%lu}\n",
-    (long)baselineCounts, (unsigned long)TARGETS[targetIdx].id
-  );
+  Serial.print("{\"type\":\"hello\",\"version\":\"V2_USB_JEWEL\",\"sensor\":\"HX710B_40HZ\",\"jewel\":true,\"baseline_counts\":");
+  Serial.print((long)baselineCounts);
+  Serial.print(",\"target_id\":");
+  Serial.print((unsigned long)TARGETS[targetIdx].id);
+  Serial.println("}");
 }
 
 void loop() {
@@ -246,13 +265,13 @@ void loop() {
         setJewelRGB(0, 140, 140);
         delay(150);
         if (state == STATE_PAUSED) showPausedPattern(); else showReadyPattern();
-        Serial.printf("{\"type\":\"control_event\",\"event\":\"zero_accepted\",\"baseline_counts\":%ld}\n", (long)baselineCounts);
+        printZeroAccepted((long)baselineCounts);
       }
     } else if (cmd == 'c' || cmd == 'C') {
       if (sensorOk && state == STATE_READY) runInteractiveSpanCalibration();
     } else if (cmd == 'n' || cmd == 'N') {
       targetIdx = (targetIdx + 1) % NUM_TARGETS;
-      Serial.printf("{\"type\":\"control_event\",\"event\":\"target_changed\",\"target_id\":%lu}\n", (unsigned long)TARGETS[targetIdx].id);
+      printTargetChanged((unsigned long)TARGETS[targetIdx].id);
     }
   }
 
@@ -264,7 +283,7 @@ void loop() {
       setJewelRGB(0, 140, 140);
       delay(150);
       if (state == STATE_PAUSED) showPausedPattern(); else showReadyPattern();
-      Serial.printf("{\"type\":\"control_event\",\"event\":\"zero_accepted\",\"baseline_counts\":%ld}\n", (long)baselineCounts);
+      printZeroAccepted((long)baselineCounts);
     } else {
       Serial.println("{\"type\":\"control_event\",\"event\":\"zero_rejected\"}");
     }
@@ -279,7 +298,7 @@ void loop() {
     unsigned long held = now - pausePressMs;
     if (held >= 800) {
       targetIdx = (targetIdx + 1) % NUM_TARGETS;
-      Serial.printf("{\"type\":\"control_event\",\"event\":\"target_changed\",\"target_id\":%lu}\n", (unsigned long)TARGETS[targetIdx].id);
+      printTargetChanged((unsigned long)TARGETS[targetIdx].id);
     } else if (held >= 35) {
       if (state == STATE_PAUSED) {
         state = sensorOk ? STATE_READY : STATE_FAULT;
@@ -336,10 +355,14 @@ void loop() {
   float estDeltaKpa = (smoothedEffort / 100.0f) * FULL_SCALE_KPA;
   sampleSeq++;
 
-  Serial.printf(
-    "{\"type\":\"sample\",\"seq\":%lu,\"ms\":%lu,\"sensor\":\"HX710B\",\"raw_counts\":%ld,\"delta_counts\":%ld,\"delta_kpa\":%.2f,\"effort_pct\":%.1f,\"target_id\":%lu,\"force_n\":null}\n",
-    (unsigned long)sampleSeq, now, (long)rawCounts, (long)deltaCounts, estDeltaKpa, smoothedEffort, (unsigned long)TARGETS[targetIdx].id
-  );
+  Serial.print("{\"type\":\"sample\",\"seq\":"); Serial.print((unsigned long)sampleSeq);
+  Serial.print(",\"ms\":"); Serial.print(now);
+  Serial.print(",\"sensor\":\"HX710B\",\"raw_counts\":"); Serial.print((long)rawCounts);
+  Serial.print(",\"delta_counts\":"); Serial.print((long)deltaCounts);
+  Serial.print(",\"delta_kpa\":"); Serial.print(estDeltaKpa, 2);
+  Serial.print(",\"effort_pct\":"); Serial.print(smoothedEffort, 1);
+  Serial.print(",\"target_id\":"); Serial.print((unsigned long)TARGETS[targetIdx].id);
+  Serial.println(",\"force_n\":null}");
 
   const EffortTarget& activeTarget = TARGETS[targetIdx];
   switch (state) {
@@ -359,11 +382,13 @@ void loop() {
         int finalCls = classifyEffort(peakEffort, activeTarget);
         attemptCount++;
         showClassificationLED(finalCls);
-        Serial.printf(
-          "{\"type\":\"attempt\",\"attempt\":%lu,\"target_id\":%lu,\"peak_effort_pct\":%.1f,\"duration_ms\":%lu,\"outcome\":\"%s\",\"passed\":%s}\n",
-          (unsigned long)attemptCount, (unsigned long)activeTarget.id, peakEffort, durMs,
-          outcomeLabel(finalCls), (finalCls == 0) ? "true" : "false"
-        );
+        Serial.print("{\"type\":\"attempt\",\"attempt\":"); Serial.print((unsigned long)attemptCount);
+        Serial.print(",\"target_id\":"); Serial.print((unsigned long)activeTarget.id);
+        Serial.print(",\"peak_effort_pct\":"); Serial.print(peakEffort, 1);
+        Serial.print(",\"duration_ms\":"); Serial.print(durMs);
+        Serial.print(",\"outcome\":\""); Serial.print(outcomeLabel(finalCls));
+        Serial.print("\",\"passed\":"); Serial.print((finalCls == 0) ? "true" : "false");
+        Serial.println("}");
         resultShownMs = now;
         state = STATE_RECOVERY;
       }

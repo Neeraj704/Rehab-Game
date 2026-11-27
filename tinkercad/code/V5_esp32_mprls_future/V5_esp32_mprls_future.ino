@@ -147,10 +147,11 @@ void setup() {
 
   state = STATE_READY;
   showReadyPattern();
-  Serial.printf(
-    "{\"type\":\"hello\",\"version\":\"V5_FUTURE_MPRLS\",\"sensor\":\"MPRLS_0x18\",\"baseline_kpa\":%.2f,\"target_id\":%lu}\n",
-    baselineKpa, (unsigned long)activeTarget.targetId
-  );
+  Serial.print("{\"type\":\"hello\",\"version\":\"V5_FUTURE_MPRLS\",\"sensor\":\"MPRLS_0x18\",\"baseline_kpa\":");
+  Serial.print(baselineKpa, 2);
+  Serial.print(",\"target_id\":");
+  Serial.print((unsigned long)activeTarget.targetId);
+  Serial.println("}");
 }
 
 void loop() {
@@ -160,7 +161,9 @@ void loop() {
   if (lastZeroBtnState == HIGH && zeroNow == LOW && (now - lastZeroBtnMs > DEBOUNCE_MS)) {
     lastZeroBtnMs = now;
     if (sensorOk && (state == STATE_READY || state == STATE_PAUSED) && captureRelaxedBaseline()) {
-      Serial.printf("{\"type\":\"control_event\",\"event\":\"zero_accepted\",\"baseline_kpa\":%.2f}\n", baselineKpa);
+      Serial.print("{\"type\":\"control_event\",\"event\":\"zero_accepted\",\"baseline_kpa\":");
+      Serial.print(baselineKpa, 2);
+      Serial.println("}");
       setAllPixels(0, 120, 120); delay(150);
       if (state == STATE_PAUSED) showPausedPattern(); else showReadyPattern();
     } else {
@@ -202,10 +205,14 @@ void loop() {
   if (effortPct > 100.0f) effortPct = 100.0f;
   sampleSeq++;
 
-  Serial.printf(
-    "{\"type\":\"sample\",\"seq\":%lu,\"ms\":%lu,\"sensor\":\"MPRLS_0x18\",\"abs_kpa\":%.2f,\"base_kpa\":%.2f,\"delta_kpa\":%.2f,\"effort_pct\":%.1f,\"target_id\":%lu,\"force_n\":null}\n",
-    (unsigned long)sampleSeq, now, pressureKpa, baselineKpa, filteredDelta, effortPct, (unsigned long)activeTarget.targetId
-  );
+  Serial.print("{\"type\":\"sample\",\"seq\":"); Serial.print((unsigned long)sampleSeq);
+  Serial.print(",\"ms\":"); Serial.print(now);
+  Serial.print(",\"sensor\":\"MPRLS_0x18\",\"abs_kpa\":"); Serial.print(pressureKpa, 2);
+  Serial.print(",\"base_kpa\":"); Serial.print(baselineKpa, 2);
+  Serial.print(",\"delta_kpa\":"); Serial.print(filteredDelta, 2);
+  Serial.print(",\"effort_pct\":"); Serial.print(effortPct, 1);
+  Serial.print(",\"target_id\":"); Serial.print((unsigned long)activeTarget.targetId);
+  Serial.println(",\"force_n\":null}");
 
   switch (state) {
     case STATE_READY:
@@ -219,10 +226,12 @@ void loop() {
         int cls = classifyDelta(peakDeltaKpa, activeTarget);
         attemptCount++;
         showFeedbackColor(cls);
-        Serial.printf(
-          "{\"type\":\"attempt\",\"attempt\":%lu,\"target_id\":%lu,\"peak_delta_kpa\":%.2f,\"duration_ms\":%lu,\"classification\":\"%s\"}\n",
-          (unsigned long)attemptCount, (unsigned long)activeTarget.targetId, peakDeltaKpa, durMs, classificationName(cls)
-        );
+        Serial.print("{\"type\":\"attempt\",\"attempt\":"); Serial.print((unsigned long)attemptCount);
+        Serial.print(",\"target_id\":"); Serial.print((unsigned long)activeTarget.targetId);
+        Serial.print(",\"peak_delta_kpa\":"); Serial.print(peakDeltaKpa, 2);
+        Serial.print(",\"duration_ms\":"); Serial.print(durMs);
+        Serial.print(",\"classification\":\""); Serial.print(classificationName(cls));
+        Serial.println("\"}");
         resultShownMs = now;
         state = STATE_RECOVERY;
       }
